@@ -163,6 +163,18 @@
   --leading-relaxed: 1.875;
 }
 
+html[data-text-size="125"] {
+  font-size: 125%;
+}
+
+html[data-text-size="150"] {
+  font-size: 150%;
+}
+
+html[data-text-size="200"] {
+  font-size: 200%;
+}
+
 .dark {
   --background: oklch(0.145 0 0);
   --foreground: oklch(0.985 0 0);

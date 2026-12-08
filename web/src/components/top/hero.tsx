@@ -33,7 +33,7 @@ export function Hero() {
           <Button
             asChild
             size="lg"
-            className="mt-5 rounded-md border-primary bg-none bg-primary text-primary-foreground"
+            className="mt-5 h-auto min-h-10 max-w-full rounded-md border-primary bg-none bg-primary px-3 py-2 whitespace-normal text-primary-foreground sm:px-6"
           >
             <a href="#bills">
               議案を探す <span aria-hidden="true">↓</span>

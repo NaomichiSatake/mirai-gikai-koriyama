@@ -42,12 +42,12 @@ export function YamagataBills() {
       <section id="bills" aria-labelledby="session-heading">
         <h2 id="session-heading" className="text-2xl font-bold">令和8年9月定例会</h2>
         <p className="mt-1 text-sm">2026年9月3日〜9月25日</p>
-        <div role="search" className="mt-6 grid grid-cols-[minmax(0,1fr)_minmax(7rem,28%)] gap-3">
-          <div className="grid min-w-0 gap-1">
+        <div role="search" className="mt-6 flex flex-wrap gap-3">
+          <div className="grid min-w-0 flex-[3_1_10rem] gap-1">
             <label htmlFor={queryId} className="text-sm font-bold">議案を検索</label>
             <input id={queryId} type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="キーワード・議案番号" className="min-w-0 rounded-md border bg-card p-2" />
           </div>
-          <div className="grid min-w-0 gap-1">
+          <div className="grid min-w-0 flex-[1_1_7rem] gap-1">
             <label htmlFor={resultId} className="text-sm font-bold">議決結果</label>
             <select id={resultId} value={result} onChange={(event) => setResult(event.target.value)} className="min-w-0 rounded-md border bg-card p-2">
               <option value="">すべて</option>

@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { siteConfig } from "@/config/site.config";
+import { TextSizeScaleInitializer } from "@/lib/text-size/initializer";
 import "./globals.css";
 
 const publicUrl = process.env.NEXT_PUBLIC_WEB_URL
@@ -24,8 +25,11 @@ export const viewport: Viewport = { themeColor: "#f8f5ee" };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="ja">
-      <body className="antialiased">{children}</body>
+    <html lang="ja" suppressHydrationWarning>
+      <body className="antialiased">
+        <TextSizeScaleInitializer />
+        {children}
+      </body>
     </html>
   );
 }
