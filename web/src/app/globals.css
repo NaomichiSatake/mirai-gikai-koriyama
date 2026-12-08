@@ -106,11 +106,11 @@
 
   /* Progress */
   --color-mirai-progress-track: #d9d9d9;
-  --color-mirai-progress-fill: #dbd3f9;
+  --color-mirai-progress-fill: #eee3eb;
 
   /* Gradient endpoints */
-  --color-mirai-gradient-start: #dbd3f9;
-  --color-mirai-gradient-end: #ede9fd;
+  --color-mirai-gradient-start: #eee3eb;
+  --color-mirai-gradient-end: #f4eaed;
 
   /* 事務事業評価グレード */
   --color-grade-a: #22c55e;
@@ -128,14 +128,14 @@
   --font-noto-sans-jp: "Noto Sans JP", system-ui, sans-serif;
   --font-lexend-giga: "Lexend Giga", system-ui, sans-serif;
   --radius: 0.625rem;
-  --background: #f7f4ee;
+  --background: #f8f5ee;
   --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);
-  --primary: #a495d6;
-  --primary-accent: #7a6cc0;
+  --primary: #583552;
+  --primary-accent: #714e6c;
   --primary-foreground: oklch(0.985 0 0);
   --secondary: oklch(0.97 0 0);
   --secondary-foreground: oklch(0.205 0 0);

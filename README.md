@@ -1,3 +1,31 @@
+# みらい議会＠山形市
+
+福岡市版の公開用 Next.js アプリを山形市向けに改修した閲覧用β版です。2026年12月9日に、トップページ、議案検索、出典、配色と画像を山形市向けに変更しました。上流の AGPL-3.0 ライセンスは [LICENSE](LICENSE) を参照してください。
+
+掲載データは山形市公式の令和8年9月定例会の議決20件です。出典URLは `web/src/features/bills/shared/yamagata-bills.json` に保存しています。
+
+## ローカルで確認
+
+Node.js 24 と pnpm を使います。
+
+```sh
+pnpm install --frozen-lockfile
+pnpm --filter web build
+```
+
+静的ファイルは `web/out` に出力されます。ローカルの静的HTTPサーバーでこのディレクトリを配信してください。
+
+## Vercel公開時の設定
+
+Vercelのプロジェクトルートは `web` です。実際にデプロイするブランチを公開しているリポジトリのURLを `NEXT_PUBLIC_SOURCE_REPOSITORY` に設定すると、フッターにリンクが表示されます。公開URLを明示する場合は `NEXT_PUBLIC_WEB_URL` を設定します。閲覧用β版は、SupabaseやAIサービスの設定を使いません。
+
+[本家リポジトリ](https://github.com/team-mirai/mirai-gikai) · [フォークガイドライン](https://github.com/team-mirai/mirai-gikai/blob/develop/FORK_GUIDELINES.md) · [派生元の福岡市版](https://github.com/bakumon1107/mirai-gikai-fukuoka-city)
+
+<details>
+<summary>派生元のREADME（福岡市版）</summary>
+
+
+
 # みらい議会ー福岡市版
 
 公開URL: （デプロイ後に更新）
@@ -194,5 +222,4 @@ WHERE email = '<1で作成したユーザーのemail>';
 > [!NOTE]
 > 開発環境では、seedデータによって、`email: admin@example.com, password: admin123456` のAdminユーザーが作成されます。
 
-
-
+</details>

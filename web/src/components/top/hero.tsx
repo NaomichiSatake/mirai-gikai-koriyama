@@ -1,41 +1,46 @@
 import Image from "next/image";
 import { Container } from "@/components/layouts/container";
+import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/config/site.config";
 
 export function Hero() {
   return (
-    <div className="relative w-full h-[80vh] min-h-[400px] md:h-[70vh]">
-      <Image
-        src="/img/hero_background.png"
-        alt={siteConfig.councilName}
-        fill
-        priority
-        className="object-cover"
-        sizes="100vw"
-        quality={85}
-      />
-      <div className="absolute bottom-[30vh] left-0 right-0 py-4">
-        <Container>
-          <p className="font-bold text-xl md:text-2xl leading-relaxed">
-            いま{siteConfig.councilName}で議論されていること <br />
-            やさしい言葉で説明します
-          </p>
-          <p className="mt-2 font-lexend text-xs">
-            {/* 表示したい場合は `powered by ${siteConfig.operator.name}` とかで*/}
-            {siteConfig.features.showTeamMiraiSection
-              ? "powered by Team Mirai & AI"
-              : ""}
-          </p>
-        </Container>
+    <section className="relative isolate overflow-hidden border-b border-border bg-background">
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 -z-10 h-[76%] md:inset-y-0 md:left-auto md:h-full md:w-[90%] md:max-w-[1240px]">
+        <Image
+          src="/yamagata/hero-stipple.jpg"
+          alt=""
+          fill
+          priority
+          sizes="(min-width: 1400px) 1240px, (min-width: 700px) 90vw, 100vw"
+          className="object-cover object-[88%_100%] opacity-85 md:object-bottom"
+        />
+        <div className="absolute inset-0 bg-linear-to-b from-background via-background/30 via-36% to-transparent to-72% md:bg-linear-to-r md:via-background/50 md:via-25% md:to-53%" />
       </div>
-
-      {/* スクロールインジケーター */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center animate-bounce-gentle">
-        <div className="w-[1px] h-[34px] bg-black"></div>
-        <p className="mt-2 font-lexend text-[10px] leading-[20px] text-black">
-          Scroll
-        </p>
-      </div>
-    </div>
+      <Container className="flex min-h-[29rem] items-start py-10 md:min-h-[27rem] md:items-center md:py-14">
+        <div>
+          <p className="text-sm font-bold text-primary">
+            {siteConfig.councilName}の議案・議決結果
+          </p>
+          <h1 className="mt-3 text-4xl leading-tight font-bold md:text-5xl">
+            {siteConfig.councilName}で
+            <br />
+            何が決まった？
+          </h1>
+          <p className="mt-4 max-w-xs text-sm leading-relaxed">
+            議案名や議案番号から探して、議決結果と市の公式資料を確認できます。
+          </p>
+          <Button
+            asChild
+            size="lg"
+            className="mt-5 rounded-md border-primary bg-none bg-primary text-primary-foreground"
+          >
+            <a href="#bills">
+              議案を探す <span aria-hidden="true">↓</span>
+            </a>
+          </Button>
+        </div>
+      </Container>
+    </section>
   );
 }

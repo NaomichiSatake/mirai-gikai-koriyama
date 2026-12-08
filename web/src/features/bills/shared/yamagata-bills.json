@@ -1,0 +1,138 @@
+{
+  "sources": [
+    {
+      "label": "議決議案一覧（令和8年9月定例会）",
+      "url": "https://www.city.yamagata-yamagata.lg.jp/gikai/kaigikekka/1001699/1019454/1019457.html"
+    },
+    {
+      "label": "市議会定例会議案",
+      "url": "https://www.city.yamagata-yamagata.lg.jp/shiseijoho/1009495/1009501.html"
+    },
+    {
+      "label": "会議録の案内",
+      "url": "https://www.city.yamagata-yamagata.lg.jp/gikai/kaigiroku/index.html"
+    }
+  ],
+  "bills": [
+    {
+      "number": 59,
+      "title": "令和7年度山形市一般会計及び特別会計歳入歳出決算認定について",
+      "date": "2026-09-25",
+      "result": "recognized"
+    },
+    {
+      "number": 60,
+      "title": "令和7年度山形市水道事業会計剰余金の処分及び決算認定について",
+      "date": "2026-09-25",
+      "result": "both"
+    },
+    {
+      "number": 61,
+      "title": "令和7年度山形市公共下水道事業会計剰余金の処分及び決算認定について",
+      "date": "2026-09-25",
+      "result": "both"
+    },
+    {
+      "number": 62,
+      "title": "令和7年度山形市農業集落排水事業会計剰余金の処分及び決算認定について",
+      "date": "2026-09-25",
+      "result": "both"
+    },
+    {
+      "number": 63,
+      "title": "令和7年度山形市立病院済生館事業会計決算認定について",
+      "date": "2026-09-25",
+      "result": "recognized"
+    },
+    {
+      "number": 64,
+      "title": "令和8年度山形市一般会計補正予算",
+      "date": "2026-09-03",
+      "result": "passed"
+    },
+    {
+      "number": 65,
+      "title": "令和8年度山形市一般会計補正予算",
+      "date": "2026-09-25",
+      "result": "passed"
+    },
+    {
+      "number": 66,
+      "title": "令和8年度山形市駐車場事業会計補正予算",
+      "date": "2026-09-25",
+      "result": "passed"
+    },
+    {
+      "number": 67,
+      "title": "土地の処分について（山形北インター産業団地分譲用地）",
+      "date": "2026-09-25",
+      "result": "consent"
+    },
+    {
+      "number": 68,
+      "title": "土地の処分について（山形北インター産業団地分譲用地）",
+      "date": "2026-09-25",
+      "result": "consent"
+    },
+    {
+      "number": 69,
+      "title": "土地の処分について（山形北インター産業団地分譲用地）",
+      "date": "2026-09-25",
+      "result": "consent"
+    },
+    {
+      "number": 70,
+      "title": "テント式パーティションの購入について",
+      "date": "2026-09-25",
+      "result": "consent"
+    },
+    {
+      "number": 71,
+      "title": "水循環式手洗い器の購入について",
+      "date": "2026-09-25",
+      "result": "consent"
+    },
+    {
+      "number": 72,
+      "title": "山形市史編さん委員会条例の設定について",
+      "date": "2026-09-25",
+      "result": "passed"
+    },
+    {
+      "number": 73,
+      "title": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律の制定等に伴う関係条例の整備に関する条例の設定について",
+      "date": "2026-09-25",
+      "result": "passed"
+    },
+    {
+      "number": 74,
+      "title": "山形市職員の勤務時間、休暇等に関する条例の一部改正について",
+      "date": "2026-09-25",
+      "result": "passed"
+    },
+    {
+      "number": 75,
+      "title": "山形市職員の特殊勤務手当に関する条例の一部改正について",
+      "date": "2026-09-25",
+      "result": "passed"
+    },
+    {
+      "number": 76,
+      "title": "「工事請負契約の締結について」の一部変更について（山形市立出羽小学校屋内運動場改築建築工事）",
+      "date": "2026-09-25",
+      "result": "consent"
+    },
+    {
+      "number": 77,
+      "title": "「工事請負契約の締結について」の一部変更について（山形市立出羽小学校屋内運動場改築機械設備工事）",
+      "date": "2026-09-25",
+      "result": "consent"
+    },
+    {
+      "number": 78,
+      "title": "工事請負変更契約の締結について（山形市立出羽小学校屋内運動場改築電気設備工事）",
+      "date": "2026-09-25",
+      "result": "consent"
+    }
+  ]
+}

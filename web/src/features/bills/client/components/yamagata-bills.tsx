@@ -1,0 +1,89 @@
+"use client";
+
+import { useId, useState } from "react";
+import { Container } from "@/components/layouts/container";
+import data from "../../shared/yamagata-bills.json";
+
+const labels = {
+  passed: "可決",
+  recognized: "認定",
+  both: "可決・認定",
+  consent: "同意",
+} as const;
+
+type Result = keyof typeof labels;
+
+function normalize(text: string) {
+  return text.normalize("NFKC").trim().toLocaleLowerCase("ja");
+}
+
+const bills = data.bills.map((bill) => ({
+  ...bill,
+  result: bill.result as Result,
+  numberLabel: `議第${bill.number}号`,
+  searchText: normalize(`議第${bill.number}号 ${bill.title}`),
+}));
+
+export function YamagataBills() {
+  const queryId = useId();
+  const resultId = useId();
+  const [query, setQuery] = useState("");
+  const [result, setResult] = useState("");
+  const words = normalize(query).split(/\s+/).filter(Boolean);
+  const filtered = bills.filter((bill) =>
+    (!result || bill.result === result) &&
+    words.every((word) => bill.searchText.includes(word))
+  );
+
+  return (
+    <Container className="py-12">
+      <section id="bills" aria-labelledby="session-heading">
+        <h2 id="session-heading" className="text-2xl font-bold">令和8年9月定例会</h2>
+        <p className="mt-1 text-sm">2026年9月3日〜9月25日</p>
+        <div role="search" className="mt-6 grid grid-cols-[minmax(0,1fr)_minmax(7rem,28%)] gap-3">
+          <div className="grid min-w-0 gap-1">
+            <label htmlFor={queryId} className="text-sm font-bold">議案を検索</label>
+            <input id={queryId} type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="議案名・議案番号" className="min-w-0 rounded-md border bg-card p-2" />
+          </div>
+          <div className="grid min-w-0 gap-1">
+            <label htmlFor={resultId} className="text-sm font-bold">議決結果</label>
+            <select id={resultId} value={result} onChange={(event) => setResult(event.target.value)} className="min-w-0 rounded-md border bg-card p-2">
+              <option value="">すべて</option>
+              {Object.entries(labels).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
+            </select>
+          </div>
+        </div>
+        <p role="status" className="my-3 text-sm">{filtered.length}件の議案</p>
+        {filtered.length ? (
+          <ul className="divide-y border-y bg-card">
+            {filtered.map((bill) => (
+              <li id={`bill-${bill.number}`} key={bill.number} data-result={bill.result}>
+                <details className="px-3">
+                  <summary className="cursor-pointer py-3 text-primary">
+                    <span className="inline-flex w-[calc(100%-1.25rem)] flex-wrap items-baseline gap-x-2.5 gap-y-1 align-top text-foreground">
+                      <span className="text-sm">{bill.numberLabel}</span>
+                      <span className="rounded bg-mirai-gradient px-2 text-xs font-bold text-primary">{labels[bill.result]}</span>
+                      <span className="basis-full font-bold sm:basis-auto">{bill.title}</span>
+                    </span>
+                  </summary>
+                  <div className="pb-3 pl-4 text-sm">
+                    <p><time dateTime={bill.date}>9月{Number(bill.date.slice(-2))}日</time>議決</p>
+                    <a className="mt-1 inline-block text-primary underline" href={data.sources[0].url}>山形市公式の議決議案一覧 ↗</a>
+                  </div>
+                </details>
+              </li>
+            ))}
+          </ul>
+        ) : <p>該当する議案がありません。検索語や議決結果を変更してください。</p>}
+      </section>
+      <section id="sources" className="mt-12" aria-labelledby="sources-heading">
+        <h2 id="sources-heading" className="text-lg font-bold">公式資料</h2>
+        <ul className="mt-2 space-y-1 text-primary underline">
+          {data.sources.map((source) => (
+            <li key={source.url}><a href={source.url}>{source.label} ↗</a></li>
+          ))}
+        </ul>
+      </section>
+    </Container>
+  );
+}

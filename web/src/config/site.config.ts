@@ -4,24 +4,25 @@
  * @see docs/kawasaki/20260304_1000_別地域向けfork手順.md
  */
 export const siteConfig = {
-  siteName: "みらい議会＠福岡市",
+  sourceRepository: process.env.NEXT_PUBLIC_SOURCE_REPOSITORY,
+  siteName: "みらい議会＠山形市",
   siteDescription:
-    "福岡市議会で今どんな議案が検討されているか、わかりやすく伝えるプラットフォームです",
-  cityName: "福岡市",
-  councilName: "福岡市議会",
+    "山形市議会の議案と議決結果を公式資料から確認できる自主運営サイトです。",
+  cityName: "山形市",
+  councilName: "山形市議会",
   keywords: [
-    "みらい議会ー福岡市版",
+    "みらい議会＠山形市",
     "議案",
-    "福岡市",
+    "山形市",
     "市議会",
     "地方政治",
     "政策",
     "解説",
   ],
-  councilBaseUrl: "https://gikai.city.fukuoka.lg.jp/",
+  councilBaseUrl: "https://www.city.yamagata-yamagata.lg.jp/gikai/index.html",
   /** 議案・議決結果の一覧ページ */
-  councilBillsDetailUrl: "https://gikai.city.fukuoka.lg.jp/result/result/",
-  twitterHashtag: "みらい議会福岡市版", // # なし
+  councilBillsDetailUrl: "https://www.city.yamagata-yamagata.lg.jp/gikai/kaigikekka/1001699/index.html",
+  twitterHashtag: "みらい議会山形市版", // # なし
   externalLinks: {
     report: "https://forms.gle/PbZdpdRzTrsAuDST7",
     aboutNote: "",
