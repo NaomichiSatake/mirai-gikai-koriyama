@@ -1,11 +1,11 @@
 import { Hero } from "@/components/top/hero";
-import { YamagataBills } from "@/features/bills/client/components/yamagata-bills";
+import { KoriyamaBills } from "@/features/bills/client/components/koriyama-bills";
 
 export default function Home() {
   return (
     <>
       <Hero />
-      <YamagataBills />
+      <KoriyamaBills />
     </>
   );
 }

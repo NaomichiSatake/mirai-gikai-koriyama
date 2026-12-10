@@ -9,17 +9,26 @@ import { TextSizeSelect } from "@/lib/text-size/text-size-select";
 export default function MainGroupLayout({ children }: { children: ReactNode }) {
   return (
     <>
-      <a href="#bills" className="sr-only focus:not-sr-only">議案一覧へ移動</a>
+      <a href="#bills" className="sr-only focus:not-sr-only">
+        議案一覧へ移動
+      </a>
       <header className="border-b border-border bg-card">
         <Container className="flex min-h-16 flex-wrap items-center justify-between gap-x-5 gap-y-2 py-2">
-          <Link href="/" className="flex max-w-full items-center gap-2 text-sm font-bold sm:text-base">
-            <Image src="/yamagata/icon.png" width={32} height={32} alt="" />
+          <Link
+            href="/"
+            className="flex max-w-full items-center gap-2 text-sm font-bold sm:text-base"
+          >
+            <Image src="/koriyama/icon.png" width={32} height={32} alt="" />
             {siteConfig.siteName}
           </Link>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
             <TextSizeSelect />
-            <nav aria-label="メインメニュー" className="flex flex-wrap gap-3 text-sm font-bold text-primary">
-              <a href="#bills">議案一覧</a><a href="#sources">出典</a>
+            <nav
+              aria-label="メインメニュー"
+              className="flex flex-wrap gap-3 text-sm font-bold text-primary"
+            >
+              <a href="#bills">議案一覧</a>
+              <a href="#sources">出典</a>
             </nav>
           </div>
         </Container>

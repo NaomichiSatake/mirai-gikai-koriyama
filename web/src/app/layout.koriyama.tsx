@@ -4,8 +4,9 @@ import { siteConfig } from "@/config/site.config";
 import { TextSizeScaleInitializer } from "@/lib/text-size/initializer";
 import "./globals.css";
 
-const publicUrl = process.env.NEXT_PUBLIC_WEB_URL
-  ?? (process.env.VERCEL_PROJECT_PRODUCTION_URL
+const publicUrl =
+  process.env.NEXT_PUBLIC_WEB_URL ??
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
     ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
     : undefined);
 
@@ -13,11 +14,20 @@ export const metadata: Metadata = {
   ...(publicUrl && { metadataBase: new URL(publicUrl) }),
   title: siteConfig.siteName,
   description: siteConfig.siteDescription,
-  icons: { icon: "/yamagata/icon.png", apple: "/yamagata/icon.png" },
-  manifest: "/yamagata/manifest.webmanifest",
+  icons: { icon: "/koriyama/icon.png", apple: "/koriyama/icon.png" },
+  manifest: "/koriyama/manifest.webmanifest",
   openGraph: {
     siteName: siteConfig.siteName,
-    images: [{ url: "/yamagata/ogp.jpg", width: 1200, height: 630 }],
+    ...(publicUrl && {
+      images: [
+        {
+          url: "/koriyama/kaiseizan.jpg",
+          width: 2448,
+          height: 1836,
+          alt: "開成山公園の五十鈴湖",
+        },
+      ],
+    }),
   },
 };
 

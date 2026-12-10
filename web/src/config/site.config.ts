@@ -5,24 +5,25 @@
  */
 export const siteConfig = {
   sourceRepository: process.env.NEXT_PUBLIC_SOURCE_REPOSITORY,
-  siteName: "みらい議会＠山形市",
+  siteName: "みらい議会＠郡山市",
   siteDescription:
-    "山形市議会の議案と議決結果を公式資料から確認できる自主運営サイトです。",
-  cityName: "山形市",
-  councilName: "山形市議会",
+    "郡山市議会に提出された議案をやさしい言葉で読み、郡山市の公式資料を確認できる自主運営サイトです。",
+  cityName: "郡山市",
+  councilName: "郡山市議会",
   keywords: [
-    "みらい議会＠山形市",
+    "みらい議会＠郡山市",
     "議案",
-    "山形市",
+    "郡山市",
     "市議会",
     "地方政治",
     "政策",
     "解説",
   ],
-  councilBaseUrl: "https://www.city.yamagata-yamagata.lg.jp/gikai/index.html",
+  councilBaseUrl: "https://www.city.koriyama.lg.jp/site/gikai/index.html",
   /** 議案・議決結果の一覧ページ */
-  councilBillsDetailUrl: "https://www.city.yamagata-yamagata.lg.jp/gikai/kaigikekka/1001699/index.html",
-  twitterHashtag: "みらい議会山形市版", // # なし
+  councilBillsDetailUrl:
+    "https://www.city.koriyama.lg.jp/soshiki/25/199146.html",
+  twitterHashtag: "みらい議会郡山市版", // # なし
   externalLinks: {
     report: "https://forms.gle/PbZdpdRzTrsAuDST7",
     aboutNote: "",

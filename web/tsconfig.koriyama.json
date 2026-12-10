@@ -2,7 +2,7 @@
   "extends": "./tsconfig.json",
   "include": [
     "next-env.d.ts",
-    "src/**/*.yamagata.tsx",
+    "src/**/*.koriyama.tsx",
     ".next/types/**/*.ts"
   ]
 }

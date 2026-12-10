@@ -1,25 +1,29 @@
-# みらい議会＠山形市
+# みらい議会＠郡山市
 
-福岡市版の公開用 Next.js アプリを山形市向けに改修した閲覧用β版です。2026年12月9日に、トップページ、議案検索、出典、配色と画像を山形市向けに変更しました。上流の AGPL-3.0 ライセンスは [LICENSE](LICENSE) を参照してください。
+山形市版をもとにした郡山市議会の議案閲覧サイトの試作です。令和8年12月定例会の市長提出議案から6件を掲載しています。資料確認日は2026年12月10日です。
 
-掲載データは山形市公式の令和8年9月定例会の議決20件です。出典URLは `web/src/features/bills/shared/yamagata-bills.json` に保存しています。
+- [郡山市議会 令和8年12月定例会の関係情報](https://www.city.koriyama.lg.jp/site/gikai/18345.html)
+- [郡山市 令和8年12月定例会の議案概要・議案書](https://www.city.koriyama.lg.jp/soshiki/25/199146.html)
+- [山形市版](https://github.com/NaomichiSatake/mirai-gikai-yamagata) · [本家リポジトリ](https://github.com/team-mirai/mirai-gikai) · [ライセンス](LICENSE)
+
+議案データは `web/src/features/bills/shared/koriyama-bills.json` にあります。背景写真は [Sugikats「開成山公園 五十鈴湖 桜の季節」](https://commons.wikimedia.org/wiki/File:%E9%96%8B%E6%88%90%E5%B1%B1%E5%85%AC%E5%9C%92_%E4%BA%94%E5%8D%81%E9%88%B4%E6%B9%96_%E6%A1%9C%E3%81%AE%E5%AD%A3%E7%AF%80.jpg)（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)、表示時にトリミング）です。
 
 ## ローカルで確認
 
-Node.js 24 と pnpm を使います。
+Node.js 24 と pnpm 11 を使います。
 
 ```sh
 pnpm install --frozen-lockfile
-pnpm --filter web build
+pnpm --filter web dev
 ```
 
-静的ファイルは `web/out` に出力されます。ローカルの静的HTTPサーバーでこのディレクトリを配信してください。
+開発サーバーは `http://localhost:3002` です。`pnpm --filter web build` で静的ファイルを `web/out` に出力します。Supabase や AI サービスの設定は不要です。
 
-## Vercel公開時の設定
+## Vercelの設定
 
-Vercelのプロジェクトルートは `web` です。実際にデプロイするブランチを公開しているリポジトリのURLを `NEXT_PUBLIC_SOURCE_REPOSITORY` に設定すると、フッターにリンクが表示されます。公開URLを明示する場合は `NEXT_PUBLIC_WEB_URL` を設定します。閲覧用β版は、SupabaseやAIサービスの設定を使いません。
+郡山市版の GitHub リポジトリを新規 Vercel プロジェクト `mirai-gikai-koriyama` に取り込みます。Root Directory は `web`、Framework Preset は Next.js、Node.js Version は 24.x です。モノレポ内の共有パッケージを読み込めるよう、Root Directory の外のソースをビルドに含めます。
 
-[本家リポジトリ](https://github.com/team-mirai/mirai-gikai) · [フォークガイドライン](https://github.com/team-mirai/mirai-gikai/blob/develop/FORK_GUIDELINES.md) · [派生元の福岡市版](https://github.com/bakumon1107/mirai-gikai-fukuoka-city)
+ビルドコマンドと出力先は `web/vercel.json` にあります。本番環境の `NEXT_PUBLIC_SOURCE_REPOSITORY` には実際にデプロイする郡山市版の公開ソースリポジトリ URL を指定します。公開 URL を明示する場合は `NEXT_PUBLIC_WEB_URL` を設定します。
 
 <details>
 <summary>派生元のREADME（福岡市版）</summary>
