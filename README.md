@@ -21,7 +21,7 @@ pnpm --filter web dev
 
 ## Vercelの設定
 
-郡山市版の GitHub リポジトリを新規 Vercel プロジェクト `mirai-gikai-koriyama` に取り込みます。Root Directory は `web`、Framework Preset は Next.js、Node.js Version は 24.x です。モノレポ内の共有パッケージを読み込めるよう、Root Directory の外のソースをビルドに含めます。
+郡山市版の GitHub リポジトリを新規 Vercel プロジェクト `mirai-gikai-koriyama` に取り込みます。Root Directory は `web`、Framework Preset は Other（静的配信）、Node.js Version は 24.x です。モノレポ内の共有パッケージを読み込めるよう、Root Directory の外のソースをビルドに含めます。
 
 ビルドコマンドと出力先は `web/vercel.json` にあります。本番環境の `NEXT_PUBLIC_SOURCE_REPOSITORY` には実際にデプロイする郡山市版の公開ソースリポジトリ URL を指定します。公開 URL を明示する場合は `NEXT_PUBLIC_WEB_URL` を設定します。
 
