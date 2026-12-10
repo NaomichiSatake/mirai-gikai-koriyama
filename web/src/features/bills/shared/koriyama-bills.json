@@ -3,7 +3,7 @@
     "id": "2026-12",
     "label": "令和8年12月定例会",
     "dates": "2026年11月27日〜12月14日（会期予定）",
-    "note": "資料確認日 2026年12月10日",
+    "note": "2026年12月11日時点の公開議案を掲載。議決結果は公表待ちです。",
     "bills": [
       {
         "number": 173,
@@ -23,6 +23,231 @@
           {
             "label": "提出議案の概要（PDF・14ページ）",
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133569.pdf#page=14"
+          },
+          {
+            "label": "議案書（PDF・4ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=4"
+          }
+        ]
+      },
+      {
+        "number": 174,
+        "category": "予算",
+        "title": "令和8年度郡山市国民健康保険特別会計補正予算（第3号）",
+        "headline": "国民健康保険の特別会計の予算を見直す",
+        "summary": "国民健康保険の特別会計の令和8年度予算を、収入と支出それぞれ708万8千円増やす案です。変更後はそれぞれ276億208万6千円です。",
+        "references": [
+          {
+            "label": "議案書（PDF・82ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=82"
+          }
+        ]
+      },
+      {
+        "number": 175,
+        "category": "予算",
+        "title": "令和8年度郡山市後期高齢者医療特別会計補正予算（第2号）",
+        "headline": "後期高齢者医療の特別会計の予算を見直す",
+        "summary": "後期高齢者医療の特別会計の令和8年度予算を、収入と支出それぞれ65万8千円増やす案です。変更後はそれぞれ51億3,266万3千円です。",
+        "references": [
+          {
+            "label": "議案書（PDF・98ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=98"
+          }
+        ]
+      },
+      {
+        "number": 176,
+        "category": "予算",
+        "title": "令和8年度郡山市介護保険特別会計補正予算（第2号）",
+        "headline": "介護保険の特別会計の予算を見直す",
+        "summary": "介護保険の特別会計の令和8年度予算を、収入と支出それぞれ1億1,139万4千円増やす案です。変更後はそれぞれ296億9,480万4千円です。",
+        "references": [
+          {
+            "label": "議案書（PDF・112ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=112"
+          }
+        ]
+      },
+      {
+        "number": 177,
+        "category": "予算",
+        "title": "令和8年度郡山市県中都市計画富田第二土地区画整理事業特別会計補正予算（第1号）",
+        "headline": "富田第二土地区画整理事業の特別会計の予算を見直す",
+        "summary": "富田第二土地区画整理事業の特別会計で、翌年度以降に支払いが発生する契約について、対象や期間、金額の上限を設定または変更します。",
+        "references": [
+          {
+            "label": "議案書（PDF・135ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=135"
+          }
+        ]
+      },
+      {
+        "number": 178,
+        "category": "予算",
+        "title": "令和8年度郡山市県中都市計画伊賀河原土地区画整理事業特別会計補正予算（第1号）",
+        "headline": "伊賀河原土地区画整理事業の特別会計の予算を見直す",
+        "summary": "伊賀河原土地区画整理事業の特別会計の令和8年度予算を、収入と支出それぞれ2億2,718万1千円減らす案です。変更後はそれぞれ8億9,233万4千円です。",
+        "references": [
+          {
+            "label": "議案書（PDF・139ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=139"
+          }
+        ]
+      },
+      {
+        "number": 179,
+        "category": "予算",
+        "title": "令和8年度郡山市県中都市計画徳定土地区画整理事業特別会計補正予算（第1号）",
+        "headline": "徳定土地区画整理事業の特別会計の予算を見直す",
+        "summary": "徳定土地区画整理事業の特別会計の令和8年度予算を、収入と支出それぞれ1億2,307万6千円減らす案です。変更後はそれぞれ4億1,720万5千円です。",
+        "references": [
+          {
+            "label": "議案書（PDF・154ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=154"
+          }
+        ]
+      },
+      {
+        "number": 180,
+        "category": "予算",
+        "title": "令和8年度郡山市県中都市計画大町土地区画整理事業特別会計補正予算（第1号）",
+        "headline": "大町土地区画整理事業の特別会計の予算を見直す",
+        "summary": "大町土地区画整理事業の特別会計の令和8年度予算を、収入と支出それぞれ1億602万3千円減らす案です。変更後はそれぞれ6億4,508万4千円です。",
+        "references": [
+          {
+            "label": "議案書（PDF・170ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=170"
+          }
+        ]
+      },
+      {
+        "number": 181,
+        "category": "予算",
+        "title": "令和8年度郡山市駐車場事業特別会計補正予算（第1号）",
+        "headline": "駐車場事業の特別会計の予算を見直す",
+        "summary": "駐車場事業の特別会計で、翌年度以降に支払いが発生する契約について、対象や期間、金額の上限を設定または変更します。",
+        "references": [
+          {
+            "label": "議案書（PDF・185ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=185"
+          }
+        ]
+      },
+      {
+        "number": 182,
+        "category": "予算",
+        "title": "令和8年度郡山市総合地方卸売市場特別会計補正予算（第1号）",
+        "headline": "総合地方卸売市場の特別会計の予算を見直す",
+        "summary": "総合地方卸売市場の特別会計の令和8年度予算を、収入と支出それぞれ27万3千円減らす案です。変更後はそれぞれ7億6,151万円です。",
+        "references": [
+          {
+            "label": "議案書（PDF・189ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=189"
+          }
+        ]
+      },
+      {
+        "number": 183,
+        "category": "予算",
+        "title": "令和8年度郡山市熱海温泉事業特別会計補正予算（第2号）",
+        "headline": "熱海温泉事業の特別会計の予算を見直す",
+        "summary": "熱海温泉事業の特別会計の令和8年度予算を、収入と支出それぞれ4,540万円減らす案です。変更後はそれぞれ5億4,142万2千円です。",
+        "references": [
+          {
+            "label": "議案書（PDF・205ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=205"
+          }
+        ]
+      },
+      {
+        "number": 184,
+        "category": "予算",
+        "title": "令和8年度郡山市舟津財産区特別会計補正予算（第2号）",
+        "headline": "舟津財産区の特別会計の予算を見直す",
+        "summary": "舟津財産区の特別会計の令和8年度に予定する事業の費用や収入、施設整備に関する予算を見直します。",
+        "references": [
+          {
+            "label": "議案書（PDF・223ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=223"
+          }
+        ]
+      },
+      {
+        "number": 185,
+        "category": "予算",
+        "title": "令和8年度郡山市水道事業会計補正予算（第1号）",
+        "headline": "水道事業会計の予算を見直す",
+        "summary": "水道事業会計の令和8年度に予定する事業の費用や収入、施設整備に関する予算を見直します。",
+        "references": [
+          {
+            "label": "議案書（PDF・230ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=230"
+          }
+        ]
+      },
+      {
+        "number": 186,
+        "category": "予算",
+        "title": "令和8年度郡山市簡易水道事業会計補正予算（第1号）",
+        "headline": "簡易水道事業会計の予算を見直す",
+        "summary": "簡易水道事業会計の令和8年度に予定する事業の費用や収入、施設整備に関する予算を見直します。",
+        "references": [
+          {
+            "label": "議案書（PDF・254ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=254"
+          }
+        ]
+      },
+      {
+        "number": 187,
+        "category": "予算",
+        "title": "令和8年度郡山市下水道事業会計補正予算（第2号）",
+        "headline": "下水道事業会計の予算を見直す",
+        "summary": "下水道事業会計の令和8年度に予定する事業の費用や収入、施設整備に関する予算を見直します。",
+        "references": [
+          {
+            "label": "議案書（PDF・270ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=270"
+          }
+        ]
+      },
+      {
+        "number": 188,
+        "category": "予算",
+        "title": "令和8年度郡山市農業集落排水事業会計補正予算（第1号）",
+        "headline": "農業集落排水事業会計の予算を見直す",
+        "summary": "農業集落排水事業会計で、翌年度以降に支払いが発生する契約について、対象や期間、金額の上限を設定または変更します。",
+        "references": [
+          {
+            "label": "議案書（PDF・297ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=297"
+          }
+        ]
+      },
+      {
+        "number": 189,
+        "category": "条例",
+        "title": "郡山市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例",
+        "headline": "農業委員など非常勤の特別職の報酬を見直す",
+        "summary": "農業委員や農地利用最適化推進委員の報酬に活動実績に応じた分を加え、非常勤の顧問などの報酬額も改める案です。",
+        "references": [
+          {
+            "label": "議案書（PDF・310ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=310"
+          }
+        ]
+      },
+      {
+        "number": 190,
+        "category": "条例",
+        "title": "郡山市高年齢者等就業支援団体認定審査会条例の一部を改正する条例",
+        "headline": "高齢者などの就業支援団体の審査条例の引用を直す",
+        "summary": "国の規則が変わり、参照先の条番号がずれたため、市の条例の引用を整える案です。",
+        "references": [
+          {
+            "label": "議案書（PDF・312ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=312"
           }
         ]
       },
@@ -36,6 +261,10 @@
           {
             "label": "提出議案の概要（PDF・22・25ページ）",
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133569.pdf#page=22"
+          },
+          {
+            "label": "議案書（PDF・313ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=313"
           }
         ]
       },
@@ -49,6 +278,10 @@
           {
             "label": "提出議案の概要（PDF・22・26ページ）",
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133569.pdf#page=22"
+          },
+          {
+            "label": "議案書（PDF・349ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=349"
           }
         ]
       },
@@ -62,6 +295,10 @@
           {
             "label": "提出議案の概要（PDF・21・26ページ）",
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133569.pdf#page=21"
+          },
+          {
+            "label": "議案書（PDF・350ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=350"
           }
         ]
       },
@@ -75,6 +312,101 @@
           {
             "label": "提出議案の概要（PDF・26ページ）",
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133569.pdf#page=26"
+          },
+          {
+            "label": "議案書（PDF・362ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=362"
+          }
+        ]
+      },
+      {
+        "number": 195,
+        "category": "条例",
+        "title": "郡山市財産区管理会条例の一部を改正する条例",
+        "headline": "舟津財産区の管理委員の定数を7人から5人に減らす",
+        "summary": "舟津財産区の財産を管理する委員会の定数を変更する案です。施行日は令和9年1月1日とされています。",
+        "references": [
+          {
+            "label": "議案書（PDF・363ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=363"
+          }
+        ]
+      },
+      {
+        "number": 196,
+        "category": "契約",
+        "title": "工事請負契約の変更について",
+        "headline": "富久山の東部幹線道路工事の契約額を変更する",
+        "summary": "地盤改良の資材が増え、労務費や資材単価も上がったため、契約額を3億9,468万円から4億8,643万1千円に変更する案です。",
+        "references": [
+          {
+            "label": "議案書（PDF・364ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=364"
+          }
+        ]
+      },
+      {
+        "number": 197,
+        "category": "その他",
+        "title": "損害賠償の額を定めることについて",
+        "headline": "並木片平線の舗装工事の契約解除に伴う賠償額を決める",
+        "summary": "市の仕様書の記載誤りで契約を解除したため、施工業者に114万3,600円を支払う案です。",
+        "references": [
+          {
+            "label": "議案書（PDF・365ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=365"
+          }
+        ]
+      },
+      {
+        "number": 198,
+        "category": "その他",
+        "title": "損害賠償の額を定めることについて",
+        "headline": "熱海温泉の配湯管工事の契約解除に伴う賠償額を決める",
+        "summary": "設計金額の計算誤りで契約を解除したため、施工業者に316万3,940円を支払う案です。",
+        "references": [
+          {
+            "label": "議案書（PDF・366ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=366"
+          }
+        ]
+      },
+      {
+        "number": 199,
+        "category": "その他",
+        "title": "損害賠償の額を定めることについて",
+        "headline": "市道桑野大槻線の水道管工事の契約解除に伴う賠償額を決める",
+        "summary": "工事費の計算に使った単価に誤りがあり契約を解除したため、施工業者に384万1,071円を支払う案です。",
+        "references": [
+          {
+            "label": "議案書（PDF・367ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=367"
+          }
+        ]
+      },
+      {
+        "number": 200,
+        "category": "その他",
+        "title": "郡山市更生園等の指定管理者の指定について",
+        "headline": "更生園と希望ヶ丘学園の管理を任せる団体を決める",
+        "summary": "2施設の管理を令和9年4月から2年間、郡山市社会福祉事業団に任せる案です。",
+        "references": [
+          {
+            "label": "議案書（PDF・368ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=368"
+          }
+        ]
+      },
+      {
+        "number": 201,
+        "category": "その他",
+        "title": "郡山市少年湖畔の村の指定管理者の指定について",
+        "headline": "少年湖畔の村の管理を任せる団体を決める",
+        "summary": "少年湖畔の村の管理を令和9年4月から2年間、NPO法人ホールアース自然学校に任せる案です。",
+        "references": [
+          {
+            "label": "議案書（PDF・369ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf#page=369"
           }
         ]
       },
@@ -86,8 +418,242 @@
         "summary": "市の主な予算を8億3,197万7千円増やす案です。増額後は1,501億9,342万7千円になります。追加分のうち8億3,000万円を、市が年度ごとのお金の過不足を調整するために積み立てている基金から取り崩します。",
         "references": [
           {
-            "label": "12月8日提出の議案書（PDF・3〜6ページ）",
+            "label": "12月8日提出の議案書（PDF・3ページ）",
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134341.pdf#page=3"
+          }
+        ]
+      },
+      {
+        "number": 203,
+        "category": "予算",
+        "title": "令和8年度郡山市国民健康保険特別会計補正予算（第4号）",
+        "headline": "国民健康保険の特別会計の予算を見直す",
+        "summary": "国民健康保険の特別会計の令和8年度予算を、収入と支出それぞれ1,263万3千円増やす案です。変更後はそれぞれ276億1,471万9千円です。",
+        "references": [
+          {
+            "label": "12月8日提出の議案書（PDF・40ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134341.pdf#page=40"
+          }
+        ]
+      },
+      {
+        "number": 204,
+        "category": "予算",
+        "title": "令和8年度郡山市後期高齢者医療特別会計補正予算（第3号）",
+        "headline": "後期高齢者医療の特別会計の予算を見直す",
+        "summary": "後期高齢者医療の特別会計の令和8年度予算を、収入と支出それぞれ322万7千円増やす案です。変更後はそれぞれ51億3,589万円です。",
+        "references": [
+          {
+            "label": "12月8日提出の議案書（PDF・52ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134341.pdf#page=52"
+          }
+        ]
+      },
+      {
+        "number": 205,
+        "category": "予算",
+        "title": "令和8年度郡山市介護保険特別会計補正予算（第3号）",
+        "headline": "介護保険の特別会計の予算を見直す",
+        "summary": "介護保険の特別会計の令和8年度予算を、収入と支出それぞれ1,497万5千円増やす案です。変更後はそれぞれ297億977万9千円です。",
+        "references": [
+          {
+            "label": "12月8日提出の議案書（PDF・64ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134341.pdf#page=64"
+          }
+        ]
+      },
+      {
+        "number": 206,
+        "category": "予算",
+        "title": "令和8年度郡山市県中都市計画伊賀河原土地区画整理事業特別会計補正予算（第2号）",
+        "headline": "伊賀河原土地区画整理事業の特別会計の予算を見直す",
+        "summary": "伊賀河原土地区画整理事業の特別会計の令和8年度予算を、収入と支出それぞれ133万8千円増やす案です。変更後はそれぞれ8億9,367万2千円です。",
+        "references": [
+          {
+            "label": "12月8日提出の議案書（PDF・76ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134341.pdf#page=76"
+          }
+        ]
+      },
+      {
+        "number": 207,
+        "category": "予算",
+        "title": "令和8年度郡山市県中都市計画徳定土地区画整理事業特別会計補正予算（第2号）",
+        "headline": "徳定土地区画整理事業の特別会計の予算を見直す",
+        "summary": "徳定土地区画整理事業の特別会計の令和8年度予算を、収入と支出それぞれ153万円増やす案です。変更後はそれぞれ4億1,873万5千円です。",
+        "references": [
+          {
+            "label": "12月8日提出の議案書（PDF・86ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134341.pdf#page=86"
+          }
+        ]
+      },
+      {
+        "number": 208,
+        "category": "予算",
+        "title": "令和8年度郡山市県中都市計画大町土地区画整理事業特別会計補正予算（第2号）",
+        "headline": "大町土地区画整理事業の特別会計の予算を見直す",
+        "summary": "大町土地区画整理事業の特別会計の令和8年度予算を、収入と支出それぞれ79万2千円増やす案です。変更後はそれぞれ6億4,587万6千円です。",
+        "references": [
+          {
+            "label": "12月8日提出の議案書（PDF・96ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134341.pdf#page=96"
+          }
+        ]
+      },
+      {
+        "number": 209,
+        "category": "予算",
+        "title": "令和8年度郡山市総合地方卸売市場特別会計補正予算（第2号）",
+        "headline": "総合地方卸売市場の特別会計の予算を見直す",
+        "summary": "総合地方卸売市場の特別会計の令和8年度予算を、収入と支出それぞれ266万5千円増やす案です。変更後はそれぞれ7億6,417万5千円です。",
+        "references": [
+          {
+            "label": "12月8日提出の議案書（PDF・106ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134341.pdf#page=106"
+          }
+        ]
+      },
+      {
+        "number": 210,
+        "category": "予算",
+        "title": "令和8年度郡山市熱海温泉事業特別会計補正予算（第3号）",
+        "headline": "熱海温泉事業の特別会計の予算を見直す",
+        "summary": "熱海温泉事業の特別会計の令和8年度に予定する事業の費用や収入、施設整備に関する予算を見直します。",
+        "references": [
+          {
+            "label": "12月8日提出の議案書（PDF・118ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134341.pdf#page=118"
+          }
+        ]
+      },
+      {
+        "number": 211,
+        "category": "予算",
+        "title": "令和8年度郡山市水道事業会計補正予算（第2号）",
+        "headline": "水道事業会計の予算を見直す",
+        "summary": "水道事業会計の令和8年度に予定する事業の費用や収入、施設整備に関する予算を見直します。",
+        "references": [
+          {
+            "label": "12月8日提出の議案書（PDF・128ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134341.pdf#page=128"
+          }
+        ]
+      },
+      {
+        "number": 212,
+        "category": "予算",
+        "title": "令和8年度郡山市簡易水道事業会計補正予算（第2号）",
+        "headline": "簡易水道事業会計の予算を見直す",
+        "summary": "簡易水道事業会計の令和8年度に予定する事業の費用や収入、施設整備に関する予算を見直します。",
+        "references": [
+          {
+            "label": "12月8日提出の議案書（PDF・144ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134341.pdf#page=144"
+          }
+        ]
+      },
+      {
+        "number": 213,
+        "category": "予算",
+        "title": "令和8年度郡山市下水道事業会計補正予算（第3号）",
+        "headline": "下水道事業会計の予算を見直す",
+        "summary": "下水道事業会計の令和8年度に予定する事業の費用や収入、施設整備に関する予算を見直します。",
+        "references": [
+          {
+            "label": "12月8日提出の議案書（PDF・155ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134341.pdf#page=155"
+          }
+        ]
+      },
+      {
+        "number": 214,
+        "category": "条例",
+        "title": "郡山市職員の給与に関する条例の一部を改正する条例",
+        "headline": "市職員の給料や期末手当などを見直す",
+        "summary": "市職員の給与表と期末手当などの支給に関する規定を改める案です。",
+        "references": [
+          {
+            "label": "12月8日提出の議案書（PDF・174ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134341.pdf#page=174"
+          }
+        ]
+      },
+      {
+        "number": 215,
+        "category": "条例",
+        "title": "郡山市一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+        "headline": "任期付きで採用する市職員の給料や手当を見直す",
+        "summary": "任期を定めて採用する市職員に適用される給与と手当の規定を改める案です。",
+        "references": [
+          {
+            "label": "12月8日提出の議案書（PDF・186ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134341.pdf#page=186"
+          }
+        ]
+      },
+      {
+        "number": 216,
+        "category": "条例",
+        "title": "郡山市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+        "headline": "会計年度任用職員の給与表を見直す",
+        "summary": "年度ごとに任用される市職員の給与について、職務や経験に応じた給料の表などを改める案です。",
+        "references": [
+          {
+            "label": "12月8日提出の議案書（PDF・189ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134341.pdf#page=189"
+          }
+        ]
+      },
+      {
+        "number": 217,
+        "category": "予算",
+        "title": "令和8年度郡山市一般会計補正予算（第10号）",
+        "headline": "一般会計の予算を見直す",
+        "summary": "一般会計の令和8年度予算を、収入と支出それぞれ1億6,942万4千円増やす案です。変更後はそれぞれ1,503億6,285万1千円です。",
+        "references": [
+          {
+            "label": "12月8日提出その2の議案書（PDF・3ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134342.pdf#page=3"
+          }
+        ]
+      },
+      {
+        "number": 218,
+        "category": "予算",
+        "title": "令和8年度郡山市水道事業会計補正予算（第3号）",
+        "headline": "水道事業会計の予算を見直す",
+        "summary": "水道事業会計の令和8年度に予定する事業の費用や収入、施設整備に関する予算を見直します。",
+        "references": [
+          {
+            "label": "12月8日提出その2の議案書（PDF・14ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134342.pdf#page=14"
+          }
+        ]
+      },
+      {
+        "number": 219,
+        "category": "条例",
+        "title": "郡山市長等の給与に関する条例の一部を改正する条例",
+        "headline": "市長などの期末手当を見直す",
+        "summary": "市長などに支払う期末手当の計算に使う割合を改める案です。",
+        "references": [
+          {
+            "label": "12月8日提出その2の議案書（PDF・30ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134342.pdf#page=30"
+          }
+        ]
+      },
+      {
+        "number": 220,
+        "category": "条例",
+        "title": "郡山市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例",
+        "headline": "市議会議員の期末手当を見直す",
+        "summary": "市議会議員に支給する期末手当の計算に使う割合を改める案です。",
+        "references": [
+          {
+            "label": "12月8日提出その2の議案書（PDF・32ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134342.pdf#page=32"
           }
         ]
       }
@@ -112,6 +678,14 @@
       {
         "label": "郡山市議会の議決結果",
         "url": "https://www.city.koriyama.lg.jp/site/gikai/2651.html"
+      },
+      {
+        "label": "議案書（PDF）",
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133870.pdf"
+      },
+      {
+        "label": "12月8日提出その2の議案書（PDF）",
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134342.pdf"
       }
     ]
   },
@@ -135,6 +709,14 @@
       {
         "label": "議決結果（10月1日・PDF）",
         "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf"
+      },
+      {
+        "label": "議案書（PDF）",
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf"
+      },
+      {
+        "label": "令和7年度決算の公式資料",
+        "url": "https://www.city.koriyama.lg.jp/soshiki/25/193212.html"
       }
     ],
     "bills": [
@@ -159,7 +741,263 @@
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129207.pdf#page=16"
           },
           {
-            "label": "議決結果（9月17日・PDF）",
+            "label": "議決結果（9月17日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=1"
+          },
+          {
+            "label": "議案書（PDF・4ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=4"
+          }
+        ]
+      },
+      {
+        "number": 116,
+        "category": "予算",
+        "title": "令和8年度郡山市国民健康保険特別会計補正予算（第2号）",
+        "headline": "国民健康保険の特別会計の予算を見直す",
+        "summary": "国民健康保険の特別会計の令和8年度予算を、収入と支出それぞれ2,875万2千円増やす内容です。変更後はそれぞれ275億9,499万8千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・37ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=37"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 117,
+        "category": "予算",
+        "title": "令和8年度郡山市後期高齢者医療特別会計補正予算（第1号）",
+        "headline": "後期高齢者医療の特別会計の予算を見直す",
+        "summary": "後期高齢者医療の特別会計の令和8年度予算を、収入と支出それぞれ1,835万5千円増やす内容です。変更後はそれぞれ51億3,200万5千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・45ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=45"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 118,
+        "category": "予算",
+        "title": "令和8年度郡山市介護保険特別会計補正予算（第1号）",
+        "headline": "介護保険の特別会計の予算を見直す",
+        "summary": "介護保険の特別会計の令和8年度予算を、収入と支出それぞれ8億5,101万7千円増やす内容です。変更後はそれぞれ295億8,341万円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・53ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=53"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 119,
+        "category": "予算",
+        "title": "令和8年度郡山市熱海温泉事業特別会計補正予算（第1号）",
+        "headline": "熱海温泉事業の特別会計の予算を見直す",
+        "summary": "熱海温泉事業の特別会計の令和8年度予算を、収入と支出それぞれ776万8千円減らす内容です。変更後はそれぞれ5億8,682万2千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・62ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=62"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 120,
+        "category": "予算",
+        "title": "令和8年度郡山市母子父子寡婦福祉資金貸付金特別会計補正予算（第1号）",
+        "headline": "母子父子寡婦福祉資金貸付金の特別会計の予算を見直す",
+        "summary": "母子父子寡婦福祉資金貸付金の特別会計の令和8年度予算を、収入と支出それぞれ166万5千円増やす内容です。変更後はそれぞれ1,670万5千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・70ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=70"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 121,
+        "category": "予算",
+        "title": "令和8年度郡山市多田野財産区特別会計補正予算（第1号）",
+        "headline": "多田野財産区の特別会計の予算を見直す",
+        "summary": "多田野財産区の特別会計の令和8年度予算を、収入と支出それぞれ293万1千円増やす内容です。変更後はそれぞれ855万1千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・78ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=78"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 122,
+        "category": "予算",
+        "title": "令和8年度郡山市河内財産区特別会計補正予算（第1号）",
+        "headline": "河内財産区の特別会計の予算を見直す",
+        "summary": "河内財産区の特別会計の令和8年度予算を、収入と支出それぞれ130万9千円増やす内容です。変更後はそれぞれ1,986万9千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・86ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=86"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 123,
+        "category": "予算",
+        "title": "令和8年度郡山市月形財産区特別会計補正予算（第1号）",
+        "headline": "月形財産区の特別会計の予算を見直す",
+        "summary": "月形財産区の特別会計の令和8年度予算を、収入と支出それぞれ9万3千円増やす内容です。変更後はそれぞれ98万3千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・94ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=94"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 124,
+        "category": "予算",
+        "title": "令和8年度郡山市舟津財産区特別会計補正予算（第1号）",
+        "headline": "舟津財産区の特別会計の予算を見直す",
+        "summary": "舟津財産区の特別会計の令和8年度予算を、収入と支出それぞれ527万4千円増やす内容です。変更後はそれぞれ2,921万3千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・102ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=102"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 125,
+        "category": "予算",
+        "title": "令和8年度郡山市舘財産区特別会計補正予算（第1号）",
+        "headline": "舘財産区の特別会計の予算を見直す",
+        "summary": "舘財産区の特別会計の令和8年度予算を、収入と支出それぞれ625万4千円増やす内容です。変更後はそれぞれ2,448万7千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・110ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=110"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 126,
+        "category": "予算",
+        "title": "令和8年度郡山市浜路財産区特別会計補正予算（第1号）",
+        "headline": "浜路財産区の特別会計の予算を見直す",
+        "summary": "浜路財産区の特別会計の令和8年度予算を、収入と支出それぞれ11万5千円増やす内容です。変更後はそれぞれ87万6千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・118ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=118"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 127,
+        "category": "予算",
+        "title": "令和8年度郡山市横沢財産区特別会計補正予算（第1号）",
+        "headline": "横沢財産区の特別会計の予算を見直す",
+        "summary": "横沢財産区の特別会計の令和8年度予算を、収入と支出それぞれ865万3千円増やす内容です。変更後はそれぞれ1,320万5千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・126ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=126"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 128,
+        "category": "予算",
+        "title": "令和8年度郡山市中野財産区特別会計補正予算（第1号）",
+        "headline": "中野財産区の特別会計の予算を見直す",
+        "summary": "中野財産区の特別会計の令和8年度予算を、収入と支出それぞれ79万2千円増やす内容です。変更後はそれぞれ509万2千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・134ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=134"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 129,
+        "category": "予算",
+        "title": "令和8年度郡山市後田財産区特別会計補正予算（第1号）",
+        "headline": "後田財産区の特別会計の予算を見直す",
+        "summary": "後田財産区の特別会計の令和8年度予算を、収入と支出それぞれ20万8千円増やす内容です。変更後はそれぞれ239万6千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・142ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=142"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・1ページ）",
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=1"
           }
         ]
@@ -177,8 +1015,48 @@
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129207.pdf#page=16"
           },
           {
-            "label": "議決結果（9月17日・PDF）",
+            "label": "議決結果（9月17日）（PDF・1ページ）",
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=1"
+          },
+          {
+            "label": "議案書（PDF・155ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=155"
+          }
+        ]
+      },
+      {
+        "number": 131,
+        "category": "条例",
+        "title": "郡山市幼保連携型認定こども園以外の認定こども園の認定の要件を定める条例の一部を改正する条例",
+        "headline": "一部の認定こども園の認定要件を見直す",
+        "summary": "国が施設の設備・運営に関する基準を改めたことに合わせ、幼保連携型以外の認定こども園の認定要件を整えます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・157ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=157"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 132,
+        "category": "条例",
+        "title": "郡山市放課後児童クラブ条例の一部を改正する条例",
+        "headline": "放課後児童クラブの利用料の滞納に関するルールを見直す",
+        "summary": "利用料の滞納を抑え、入所の公平性を保つため、放課後児童クラブの条例を改めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・158ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=158"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=2"
           }
         ]
       },
@@ -195,8 +1073,12 @@
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129207.pdf#page=17"
           },
           {
-            "label": "議決結果（9月17日・PDF）",
+            "label": "議決結果（9月17日）（PDF・2ページ）",
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=2"
+          },
+          {
+            "label": "議案書（PDF・160ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=160"
           }
         ]
       },
@@ -213,8 +1095,692 @@
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129207.pdf#page=17"
           },
           {
-            "label": "議決結果（9月17日・PDF）",
+            "label": "議決結果（9月17日）（PDF・2ページ）",
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=2"
+          },
+          {
+            "label": "議案書（PDF・162ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=162"
+          }
+        ]
+      },
+      {
+        "number": 135,
+        "category": "条例",
+        "title": "郡山市重度心身障害者医療費の助成に関する条例及び郡山市病院及び介護医療院条例の一部を改正する条例",
+        "headline": "重い障がいがある人の医療費助成などの条例を整える",
+        "summary": "介護保険法の改正で変わった条番号などに合わせ、医療費助成と市の病院・介護医療院の関連規定を整えます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・165ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=165"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 136,
+        "category": "条例",
+        "title": "郡山市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例",
+        "headline": "市が認可した町内会などの印鑑登録の規定を改める",
+        "summary": "認可を受けた地域団体の印鑑登録・証明に関する条例のうち、登録資格などの規定を見直します。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・167ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=167"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 137,
+        "category": "条例",
+        "title": "郡山市廃棄物の適正処理、再利用及び環境美化に関する条例の一部を改正する条例",
+        "headline": "ごみの処理や再利用に関する市のルールを整える",
+        "summary": "国の廃棄物処理法の改正に合わせ、一般廃棄物の処理などを定める条例の文言を整えます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・169ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=169"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 138,
+        "category": "条例",
+        "title": "郡山市交通安全対策会議条例を廃止する条例",
+        "headline": "市の交通安全対策会議を定める条例を廃止する",
+        "summary": "市が次期の交通安全計画を策定しない方針に合わせ、交通安全対策会議の条例と委員報酬に関する規定を整理します。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・172ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=172"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 139,
+        "category": "契約",
+        "title": "工事請負契約について",
+        "headline": "市役所西庁舎の省エネ改修工事を契約する",
+        "summary": "西庁舎の設計や建物・設備の改修を行い、建物で使うエネルギーを減らす工事を契約します。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・173ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=173"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 140,
+        "category": "その他",
+        "title": "和解及び債権の放棄について",
+        "headline": "子育て支援の委託で払い過ぎた消費税について和解する",
+        "summary": "非課税の委託事業で支払った消費税のうち、令和元年度以前の分は返還を求めず、令和2年度以降分を事業者が返す内容で和解します。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・175ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=175"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 141,
+        "category": "その他",
+        "title": "郡山市放課後児童クラブの指定管理者の指定について",
+        "headline": "放課後児童クラブの運営を任せる事業者を決める",
+        "summary": "金透小児童クラブなどの管理を、令和9年4月から5年間、株式会社明日葉に任せます。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・179ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=179"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 142,
+        "category": "その他",
+        "title": "専決処分の承認を求めることについて",
+        "headline": "市長が先に決めた国保税の改正と体育館修繕費を承認する",
+        "summary": "国民健康保険税条例の改正と、郡山総合体育館の緊急修繕を盛り込んだ一般会計補正予算について、議会の承認を求めたものです。",
+        "result": "承認（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・180ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129620.pdf#page=180"
+          },
+          {
+            "label": "議決結果（9月17日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 143,
+        "category": "決算",
+        "title": "令和7年度郡山市一般会計歳入歳出決算認定について",
+        "headline": "令和7年度の市の主な収入と支出を認定する",
+        "summary": "一般会計は収入が約1,550億円、支出が約1,481億円でした。翌年度に回す事業の財源を除いた実質収支は約65億円の黒字です。",
+        "result": "認定（賛成多数）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・4ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=4"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 144,
+        "category": "決算",
+        "title": "令和7年度郡山市国民健康保険特別会計歳入歳出決算認定について",
+        "headline": "国民健康保険の特別会計の令和7年度決算を認定する",
+        "summary": "国民健康保険の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・12ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=12"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 145,
+        "category": "決算",
+        "title": "令和7年度郡山市後期高齢者医療特別会計歳入歳出決算認定について",
+        "headline": "後期高齢者医療の特別会計の令和7年度決算を認定する",
+        "summary": "後期高齢者医療の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・16ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=16"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 146,
+        "category": "決算",
+        "title": "令和7年度郡山市介護保険特別会計歳入歳出決算認定について",
+        "headline": "介護保険の特別会計の令和7年度決算を認定する",
+        "summary": "介護保険の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・19ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=19"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 147,
+        "category": "決算",
+        "title": "令和7年度郡山市公共用地先行取得事業特別会計歳入歳出決算認定について",
+        "headline": "公共用地先行取得事業の特別会計の令和7年度決算を認定する",
+        "summary": "公共用地先行取得事業の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・23ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=23"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 148,
+        "category": "決算",
+        "title": "令和7年度郡山市県中都市計画荒井北井土地区画整理事業特別会計歳入歳出決算認定について",
+        "headline": "荒井北井土地区画整理事業の特別会計の令和7年度決算を認定する",
+        "summary": "荒井北井土地区画整理事業の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・26ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=26"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 149,
+        "category": "決算",
+        "title": "令和7年度郡山市県中都市計画富田第二土地区画整理事業特別会計歳入歳出決算認定について",
+        "headline": "富田第二土地区画整理事業の特別会計の令和7年度決算を認定する",
+        "summary": "富田第二土地区画整理事業の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・29ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=29"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 150,
+        "category": "決算",
+        "title": "令和7年度郡山市県中都市計画伊賀河原土地区画整理事業特別会計歳入歳出決算認定について",
+        "headline": "伊賀河原土地区画整理事業の特別会計の令和7年度決算を認定する",
+        "summary": "伊賀河原土地区画整理事業の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・32ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=32"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 151,
+        "category": "決算",
+        "title": "令和7年度郡山市県中都市計画徳定土地区画整理事業特別会計歳入歳出決算認定について",
+        "headline": "徳定土地区画整理事業の特別会計の令和7年度決算を認定する",
+        "summary": "徳定土地区画整理事業の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・35ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=35"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 152,
+        "category": "決算",
+        "title": "令和7年度郡山市県中都市計画大町土地区画整理事業特別会計歳入歳出決算認定について",
+        "headline": "大町土地区画整理事業の特別会計の令和7年度決算を認定する",
+        "summary": "大町土地区画整理事業の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・38ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=38"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 153,
+        "category": "決算",
+        "title": "令和7年度郡山市駐車場事業特別会計歳入歳出決算認定について",
+        "headline": "駐車場事業の特別会計の令和7年度決算を認定する",
+        "summary": "駐車場事業の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・41ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=41"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 154,
+        "category": "決算",
+        "title": "令和7年度郡山市県中都市計画郡山駅西口市街地再開発事業特別会計歳入歳出決算認定について",
+        "headline": "郡山駅西口市街地再開発事業の特別会計の令和7年度決算を認定する",
+        "summary": "郡山駅西口市街地再開発事業の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・44ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=44"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 155,
+        "category": "決算",
+        "title": "令和7年度郡山市総合地方卸売市場特別会計歳入歳出決算認定について",
+        "headline": "総合地方卸売市場の特別会計の令和7年度決算を認定する",
+        "summary": "総合地方卸売市場の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・47ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=47"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 156,
+        "category": "決算",
+        "title": "令和7年度郡山市工業団地開発事業特別会計歳入歳出決算認定について",
+        "headline": "工業団地開発事業の特別会計の令和7年度決算を認定する",
+        "summary": "工業団地開発事業の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・50ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=50"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 157,
+        "category": "決算",
+        "title": "令和7年度郡山市熱海温泉事業特別会計歳入歳出決算認定について",
+        "headline": "熱海温泉事業の特別会計の令和7年度決算を認定する",
+        "summary": "熱海温泉事業の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・53ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=53"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 158,
+        "category": "決算",
+        "title": "令和7年度郡山市母子父子寡婦福祉資金貸付金特別会計歳入歳出決算認定について",
+        "headline": "母子父子寡婦福祉資金貸付金の特別会計の令和7年度決算を認定する",
+        "summary": "母子父子寡婦福祉資金貸付金の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・56ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=56"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 159,
+        "category": "決算",
+        "title": "令和7年度郡山市多田野財産区特別会計歳入歳出決算認定について",
+        "headline": "多田野財産区の特別会計の令和7年度決算を認定する",
+        "summary": "多田野財産区の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・59ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=59"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 160,
+        "category": "決算",
+        "title": "令和7年度郡山市河内財産区特別会計歳入歳出決算認定について",
+        "headline": "河内財産区の特別会計の令和7年度決算を認定する",
+        "summary": "河内財産区の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・62ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=62"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 161,
+        "category": "決算",
+        "title": "令和7年度郡山市月形財産区特別会計歳入歳出決算認定について",
+        "headline": "月形財産区の特別会計の令和7年度決算を認定する",
+        "summary": "月形財産区の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・65ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=65"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 162,
+        "category": "決算",
+        "title": "令和7年度郡山市舟津財産区特別会計歳入歳出決算認定について",
+        "headline": "舟津財産区の特別会計の令和7年度決算を認定する",
+        "summary": "舟津財産区の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・68ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=68"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 163,
+        "category": "決算",
+        "title": "令和7年度郡山市舘財産区特別会計歳入歳出決算認定について",
+        "headline": "舘財産区の特別会計の令和7年度決算を認定する",
+        "summary": "舘財産区の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・71ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=71"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 164,
+        "category": "決算",
+        "title": "令和7年度郡山市浜路財産区特別会計歳入歳出決算認定について",
+        "headline": "浜路財産区の特別会計の令和7年度決算を認定する",
+        "summary": "浜路財産区の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・74ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=74"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 165,
+        "category": "決算",
+        "title": "令和7年度郡山市横沢財産区特別会計歳入歳出決算認定について",
+        "headline": "横沢財産区の特別会計の令和7年度決算を認定する",
+        "summary": "横沢財産区の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・77ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=77"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 166,
+        "category": "決算",
+        "title": "令和7年度郡山市中野財産区特別会計歳入歳出決算認定について",
+        "headline": "中野財産区の特別会計の令和7年度決算を認定する",
+        "summary": "中野財産区の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・80ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=80"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 167,
+        "category": "決算",
+        "title": "令和7年度郡山市後田財産区特別会計歳入歳出決算認定について",
+        "headline": "後田財産区の特別会計の令和7年度決算を認定する",
+        "summary": "後田財産区の特別会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・83ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=83"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 168,
+        "category": "決算",
+        "title": "令和7年度郡山市水道事業会計剰余金の処分及び決算認定について",
+        "headline": "水道事業会計の令和7年度決算を認定する",
+        "summary": "水道事業会計の令和7年度の収入と支出の実績を確認し、余った利益の扱いも決めた議案です。",
+        "result": "原案可決・認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・86ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=86"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 169,
+        "category": "決算",
+        "title": "令和7年度郡山市簡易水道事業会計決算認定について",
+        "headline": "簡易水道事業会計の令和7年度決算を認定する",
+        "summary": "簡易水道事業会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・87ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=87"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 170,
+        "category": "決算",
+        "title": "令和7年度郡山市下水道事業会計剰余金の処分及び決算認定について",
+        "headline": "下水道事業会計の令和7年度決算を認定する",
+        "summary": "下水道事業会計の令和7年度の収入と支出の実績を確認し、余った利益の扱いも決めた議案です。",
+        "result": "原案可決・認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・88ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=88"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 171,
+        "category": "決算",
+        "title": "令和7年度郡山市農業集落排水事業会計決算認定について",
+        "headline": "農業集落排水事業会計の令和7年度決算を認定する",
+        "summary": "農業集落排水事業会計の令和7年度に実際に入ったお金と使ったお金を、監査委員の意見とともに議会で確認した議案です。",
+        "result": "認定（全会一致）",
+        "references": [
+          {
+            "label": "各会計決算の議案書（PDF・89ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130124.pdf#page=89"
+          },
+          {
+            "label": "議決結果（10月1日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 172,
+        "category": "人事",
+        "title": "郡山市教育委員会委員の任命について",
+        "headline": "教育委員会の委員を任命する",
+        "summary": "市長が郡山市教育委員会の委員を任命するため、議会の同意を求めたものです。",
+        "result": "同意（全会一致）",
+        "references": [
+          {
+            "label": "議決結果（10月1日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf#page=2"
           }
         ]
       }
@@ -236,6 +1802,22 @@
       {
         "label": "議決結果（6月30日・PDF）",
         "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf"
+      },
+      {
+        "label": "議案書（PDF）",
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf"
+      },
+      {
+        "label": "6月30日提出の議案書（PDF）",
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125901.pdf"
+      },
+      {
+        "label": "議会提出意見書等",
+        "url": "https://www.city.koriyama.lg.jp/site/gikai/2649.html"
+      },
+      {
+        "label": "議決結果（6月15日・PDF）",
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124938.pdf"
       }
     ],
     "bills": [
@@ -260,7 +1842,101 @@
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124444.pdf#page=17"
           },
           {
-            "label": "議決結果（6月30日・PDF）",
+            "label": "議決結果（6月30日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=1"
+          },
+          {
+            "label": "議案書（PDF・4ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=4"
+          }
+        ]
+      },
+      {
+        "number": 87,
+        "category": "予算",
+        "title": "令和8年度郡山市国民健康保険特別会計補正予算（第1号）",
+        "headline": "国民健康保険の特別会計の予算を見直す",
+        "summary": "国民健康保険の特別会計の令和8年度予算を、収入と支出それぞれ1,245万5千円減らす内容です。変更後はそれぞれ275億6,624万6千円です。",
+        "result": "原案可決（賛成多数）",
+        "references": [
+          {
+            "label": "議案書（PDF・26ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=26"
+          },
+          {
+            "label": "議決結果（6月30日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 88,
+        "category": "予算",
+        "title": "令和8年度郡山市下水道事業会計補正予算（第1号）",
+        "headline": "行合橋中継ポンプ場の汚水ポンプを修理する",
+        "summary": "行合橋中継ポンプ場の汚水ポンプ設備を修理するため、令和8年度から9年度までに上限3,000万円の支出を約束できるようにします。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・40ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=40"
+          },
+          {
+            "label": "議決結果（6月30日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 89,
+        "category": "条例",
+        "title": "郡山市税条例の一部を改正する条例",
+        "headline": "国の税法改正に合わせて市税のルールを整える",
+        "summary": "地方税法などの改正を受け、郡山市税条例の関連する規定を改めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・46ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=46"
+          },
+          {
+            "label": "議決結果（6月30日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 90,
+        "category": "条例",
+        "title": "福島復興再生特別措置法に基づく特定事業活動における固定資産税の課税免除に関する条例の一部を改正する条例",
+        "headline": "福島復興に関する固定資産税の免除ルールを整える",
+        "summary": "対象事業に固定資産税を課さない場合などを定める国のルールが変わったため、市の条例を改めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・59ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=59"
+          },
+          {
+            "label": "議決結果（6月30日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 91,
+        "category": "条例",
+        "title": "郡山市児童福祉施設の設備及び運営に関する基準を定める条例等の一部を改正する条例",
+        "headline": "児童福祉施設の設備と運営の基準を見直す",
+        "summary": "国の児童福祉施設などの設備・運営基準が変わったことに合わせ、市のルールを整えます。",
+        "result": "原案可決（賛成多数）",
+        "references": [
+          {
+            "label": "議案書（PDF・61ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=61"
+          },
+          {
+            "label": "議決結果（6月30日）（PDF・1ページ）",
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=1"
           }
         ]
@@ -278,12 +1954,34 @@
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124444.pdf#page=17"
           },
           {
-            "label": "議決結果（6月30日・PDF）",
+            "label": "議決結果（6月30日）（PDF・1ページ）",
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=1"
           },
           {
             "label": "郡山市のこども誰でも通園制度",
             "url": "https://www.city.koriyama.lg.jp/site/kosodate/138303.html"
+          },
+          {
+            "label": "議案書（PDF・98ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=98"
+          }
+        ]
+      },
+      {
+        "number": 93,
+        "category": "条例",
+        "title": "郡山市印鑑条例の一部を改正する条例",
+        "headline": "印鑑登録のルールを国の法改正に合わせる",
+        "summary": "出入国管理や難民認定に関する法律などの改正を受け、市の印鑑登録に関する条例を改めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・99ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=99"
+          },
+          {
+            "label": "議決結果（6月15日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124938.pdf#page=1"
           }
         ]
       },
@@ -304,8 +2002,12 @@
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124444.pdf#page=18"
           },
           {
-            "label": "議決結果（6月30日・PDF）",
+            "label": "議決結果（6月30日）（PDF・1ページ）",
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=1"
+          },
+          {
+            "label": "議案書（PDF・100ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=100"
           }
         ]
       },
@@ -322,8 +2024,380 @@
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124444.pdf#page=18"
           },
           {
-            "label": "議決結果（6月30日・PDF）",
+            "label": "議決結果（6月30日）（PDF・1ページ）",
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=1"
+          },
+          {
+            "label": "議案書（PDF・103ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=103"
+          }
+        ]
+      },
+      {
+        "number": 96,
+        "category": "条例",
+        "title": "郡山市上下水道事業の設置等に関する条例の一部を改正する条例",
+        "headline": "上下水道事業の設置などを定める条例を改める",
+        "summary": "地方自治法の改正に合わせ、市の上下水道事業に関する規定を整えます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・104ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=104"
+          },
+          {
+            "label": "議決結果（6月30日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 97,
+        "category": "契約",
+        "title": "工事請負契約について",
+        "headline": "照内川の河川改修工事を契約する",
+        "summary": "照内川の河川改修工事を事業者へ発注するため、市が工事の請負契約を結びます。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・105ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=105"
+          },
+          {
+            "label": "議決結果（6月30日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 98,
+        "category": "契約",
+        "title": "工事請負契約について",
+        "headline": "愛宕川（善宝池）の河川改修工事を契約する",
+        "summary": "愛宕川（善宝池）の河川改修工事を事業者へ発注するため、市が工事の請負契約を結びます。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・106ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=106"
+          },
+          {
+            "label": "議決結果（6月30日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 99,
+        "category": "契約",
+        "title": "工事請負契約について",
+        "headline": "徳定川の河川改修工事を契約する",
+        "summary": "徳定川の河川改修工事を事業者へ発注するため、市が工事の請負契約を結びます。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・108ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=108"
+          },
+          {
+            "label": "議決結果（6月30日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 100,
+        "category": "契約",
+        "title": "工事請負契約について",
+        "headline": "大成小学校の校舎内部改修工事を契約する",
+        "summary": "大成小学校の校舎内部改修工事を事業者へ発注するため、市が工事の請負契約を結びます。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・109ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=109"
+          },
+          {
+            "label": "議決結果（6月30日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 101,
+        "category": "契約",
+        "title": "工事請負契約について",
+        "headline": "芳賀小学校の校舎内部改修工事を契約する",
+        "summary": "芳賀小学校の校舎内部改修工事を事業者へ発注するため、市が工事の請負契約を結びます。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・110ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=110"
+          },
+          {
+            "label": "議決結果（6月30日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 102,
+        "category": "契約",
+        "title": "工事請負契約について",
+        "headline": "小山田小学校の校舎内部改修工事を契約する",
+        "summary": "小山田小学校の校舎内部改修工事を事業者へ発注するため、市が工事の請負契約を結びます。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・111ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=111"
+          },
+          {
+            "label": "議決結果（6月30日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 103,
+        "category": "契約",
+        "title": "工事請負契約について",
+        "headline": "安積中学校の屋内運動場の改修工事を契約する",
+        "summary": "安積中学校の屋内運動場の改修工事を事業者へ発注するため、市が工事の請負契約を結びます。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・112ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=112"
+          },
+          {
+            "label": "議決結果（6月30日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 104,
+        "category": "契約",
+        "title": "工事請負契約について",
+        "headline": "行徳小学校の屋内運動場の改修工事を契約する",
+        "summary": "行徳小学校の屋内運動場の改修工事を事業者へ発注するため、市が工事の請負契約を結びます。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・113ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=113"
+          },
+          {
+            "label": "議決結果（6月30日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 105,
+        "category": "その他",
+        "title": "財産の取得について",
+        "headline": "消防ポンプ車を2台購入する",
+        "summary": "市が消防ポンプ自動車2台を取得するため、議会の議決を求めたものです。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・114ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=114"
+          },
+          {
+            "label": "議決結果（6月30日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 106,
+        "category": "その他",
+        "title": "財産の取得について",
+        "headline": "気化熱を使う冷風機を81台購入する",
+        "summary": "市が水の蒸発によって空気を冷やす冷風機81台を取得するため、議会の議決を求めたものです。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・115ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=115"
+          },
+          {
+            "label": "議決結果（6月30日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 107,
+        "category": "その他",
+        "title": "財産の取得について",
+        "headline": "タブレット端末を10,253台購入する",
+        "summary": "市がタブレット端末10,253台を取得するため、議会の議決を求めたものです。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・116ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=116"
+          },
+          {
+            "label": "議決結果（6月30日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 108,
+        "category": "その他",
+        "title": "財産の取得について",
+        "headline": "グランドピアノを1台購入する",
+        "summary": "市がグランドピアノ1台を取得するため、議会の議決を求めたものです。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・117ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=117"
+          },
+          {
+            "label": "議決結果（6月30日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 109,
+        "category": "その他",
+        "title": "町の区域の画定について",
+        "headline": "郡山西部第一工業団地の整備に合わせて町の区域を決める",
+        "summary": "第2期工区の区画整理に合わせ、町の区域を新たに定めます。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・118ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=118"
+          },
+          {
+            "label": "議決結果（6月30日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 110,
+        "category": "その他",
+        "title": "専決処分の承認を求めることについて",
+        "headline": "市長が先に行った年度末の予算変更を承認する",
+        "summary": "緊急のため市長が議会を開く前に決めた、令和7年度の一般会計や特別会計の補正予算などについて、議会の承認を求めたものです。",
+        "result": "承認（全会一致）",
+        "references": [
+          {
+            "label": "議案書（PDF・121ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124896.pdf#page=121"
+          },
+          {
+            "label": "議決結果（6月30日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 111,
+        "category": "人事",
+        "title": "郡山市固定資産評価審査委員会委員の選任について",
+        "headline": "固定資産評価審査委員会の委員を選ぶ",
+        "summary": "固定資産の評価額に対する不服を審査する委員会の委員を選ぶため、議会の同意を求めたものです。",
+        "result": "同意（全会一致）",
+        "references": [
+          {
+            "label": "議決結果（6月30日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 112,
+        "category": "人事",
+        "title": "郡山市月形財産区管理委員の選任について",
+        "headline": "月形財産区の管理委員を選ぶ",
+        "summary": "月形財産区の財産管理に関わる委員を選ぶため、議会の同意を求めたものです。",
+        "result": "同意（全会一致）",
+        "references": [
+          {
+            "label": "議決結果（6月30日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 113,
+        "category": "人事",
+        "title": "郡山市舘財産区管理委員の選任について",
+        "headline": "舘財産区の管理委員を選ぶ",
+        "summary": "舘財産区の財産管理に関わる委員を選ぶため、議会の同意を求めたものです。",
+        "result": "同意（全会一致）",
+        "references": [
+          {
+            "label": "議決結果（6月30日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 114,
+        "category": "予算",
+        "title": "令和8年度郡山市一般会計補正予算（第5号）",
+        "headline": "一般会計の予算を見直す",
+        "summary": "一般会計の令和8年度予算を、収入と支出それぞれ2億6,214万6千円増やす内容です。変更後はそれぞれ1,427億3,560万8千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "6月30日提出の議案書（PDF・3ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125901.pdf#page=3"
+          },
+          {
+            "label": "議決結果（6月30日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 1,
+        "kind": "council",
+        "category": "意見書",
+        "title": "地方財政の充実・強化を求める意見書",
+        "headline": "自治体の財源を充実させるよう国に求める",
+        "summary": "福祉、教育、防災などの地域の公共サービスを維持できるよう、自治体が使える財源の確保や充実を国に要望する意見書です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議会提出の意見書（PDF）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/126116.pdf"
+          },
+          {
+            "label": "議決結果（6月30日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "kind": "council",
+        "category": "意見書",
+        "title": "「被災児童生徒就学支援等事業」の継続と被災児童生徒の十分な就学支援を求める意見書",
+        "headline": "被災した児童生徒の就学支援を続けるよう求める",
+        "summary": "災害の被害を受けた児童生徒に対し、就学支援事業を続け、必要な支援を十分に行うよう国に求める意見書です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議会提出の意見書（PDF）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/126111.pdf"
+          },
+          {
+            "label": "議決結果（6月30日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=2"
           }
         ]
       }
@@ -340,14 +2414,680 @@
       },
       {
         "label": "令和8年度当初予算の概要（PDF）",
-        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/116847.pdf"
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117243.pdf"
       },
       {
         "label": "議決結果（3月19日・PDF）",
         "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf"
+      },
+      {
+        "label": "議案書（令和7年度補正予算案等）（PDF）",
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf"
+      },
+      {
+        "label": "議案書（令和8年度予算案等）（PDF）",
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf"
+      },
+      {
+        "label": "3月12日提出・令和7年度分の議案書（PDF）",
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118470.pdf"
+      },
+      {
+        "label": "3月12日提出・令和8年度分の議案書（PDF）",
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118469.pdf"
+      },
+      {
+        "label": "3月19日提出・令和7年度分の議案書（PDF）",
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118782.pdf"
+      },
+      {
+        "label": "3月19日提出・令和8年度分の議案書（PDF）",
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118781.pdf"
+      },
+      {
+        "label": "議会提出意見書等",
+        "url": "https://www.city.koriyama.lg.jp/site/gikai/2649.html"
+      },
+      {
+        "label": "議決結果（3月6日・PDF）",
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf"
+      },
+      {
+        "label": "議決結果（2月19日・PDF）",
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117264.pdf"
       }
     ],
     "bills": [
+      {
+        "number": 4,
+        "category": "予算",
+        "title": "令和7年度郡山市一般会計補正予算（第12号）",
+        "headline": "一般会計の予算を見直す",
+        "summary": "一般会計の令和7年度予算を、収入と支出それぞれ28億8,578万4千円増やす内容です。変更後はそれぞれ1,547億7,737万5千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・4ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=4"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "category": "予算",
+        "title": "令和7年度郡山市国民健康保険特別会計補正予算（第5号）",
+        "headline": "国民健康保険の特別会計の予算を見直す",
+        "summary": "国民健康保険の特別会計の令和7年度予算を、収入と支出それぞれ1億1,601万円増やす内容です。変更後はそれぞれ285億9,691万5千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・50ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=50"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "category": "予算",
+        "title": "令和7年度郡山市後期高齢者医療特別会計補正予算（第6号）",
+        "headline": "後期高齢者医療の特別会計の予算を見直す",
+        "summary": "後期高齢者医療の特別会計の令和7年度予算を、収入と支出それぞれ2億9,232万8千円増やす内容です。変更後はそれぞれ47億5,628万5千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・65ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=65"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "category": "予算",
+        "title": "令和7年度郡山市介護保険特別会計補正予算（第5号）",
+        "headline": "介護保険の特別会計の予算を見直す",
+        "summary": "介護保険の特別会計の令和7年度予算を、収入と支出それぞれ3,014万7千円増やす内容です。変更後はそれぞれ289億4,023万3千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・73ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=73"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "category": "予算",
+        "title": "令和7年度郡山市県中都市計画伊賀河原土地区画整理事業特別会計補正予算（第3号）",
+        "headline": "伊賀河原土地区画整理事業の特別会計の予算を見直す",
+        "summary": "伊賀河原土地区画整理事業の特別会計の令和7年度予算を、収入と支出それぞれ2億1,748万円減らす内容です。変更後はそれぞれ10億4,045万1千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・85ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=85"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "category": "予算",
+        "title": "令和7年度郡山市県中都市計画徳定土地区画整理事業特別会計補正予算（第3号）",
+        "headline": "徳定土地区画整理事業の特別会計の予算を見直す",
+        "summary": "徳定土地区画整理事業の特別会計の令和7年度予算を、収入と支出それぞれ4,400万円減らす内容です。変更後はそれぞれ3億6,597万9千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・96ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=96"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "category": "予算",
+        "title": "令和7年度郡山市県中都市計画大町土地区画整理事業特別会計補正予算（第3号）",
+        "headline": "大町土地区画整理事業の特別会計の予算を見直す",
+        "summary": "大町土地区画整理事業の特別会計の令和7年度予算を、収入と支出それぞれ5億880万円減らす内容です。変更後はそれぞれ5億1,014万4千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・107ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=107"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "category": "予算",
+        "title": "令和7年度郡山市工業団地開発事業特別会計補正予算（第1号）",
+        "headline": "工業団地開発事業の特別会計の予算を見直す",
+        "summary": "工業団地開発事業の特別会計の令和7年度予算を、収入と支出それぞれ1億6,111万7千円減らす内容です。変更後はそれぞれ6億5,076万4千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・120ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=120"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "category": "予算",
+        "title": "令和7年度郡山市水道事業会計補正予算（第5号）",
+        "headline": "水道事業会計の予算を見直す",
+        "summary": "水道事業会計の令和7年度に予定する事業の費用や収入、施設整備に関する予算を見直します。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・132ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=132"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "category": "予算",
+        "title": "令和7年度郡山市下水道事業会計補正予算（第3号）",
+        "headline": "下水道事業会計の予算を見直す",
+        "summary": "下水道事業会計の令和7年度に予定する事業の費用や収入、施設整備に関する予算を見直します。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・146ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=146"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "category": "条例",
+        "title": "郡山市情報公開・個人情報保護審査会条例",
+        "headline": "情報公開と個人情報保護を審査する組織を一つにする",
+        "summary": "市の情報公開審査会と個人情報保護審議会を統合し、情報公開と個人情報保護を扱う審査会を設けます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・164ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=164"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "category": "条例",
+        "title": "郡山市職員の給与に関する条例及び単純な労務に雇用される職員の給与の種類及び基準に関する条例の一部を改正する条例",
+        "headline": "市職員の初任給調整手当などを見直す",
+        "summary": "福島県の人事委員会の勧告に合わせ、初任給の調整に使う手当や、勤務先の条件に応じた手当の額を改めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・173ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=173"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "category": "条例",
+        "title": "郡山市職員の特殊勤務手当に関する条例の一部を改正する条例",
+        "headline": "危険な野生動物への対応に職員手当を設ける",
+        "summary": "クマへの対応など、危険な鳥獣の捕獲等に携わる職員に支払う手当を新設します。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・175ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=175"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "category": "条例",
+        "title": "郡山市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+        "headline": "こども誰でも通園制度の設備と運営の基準を見直す",
+        "summary": "国の基準の改正に合わせ、保育所などを短時間利用できる乳児等通園支援事業の設備や運営のルールを整えます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・176ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=176"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "category": "条例",
+        "title": "郡山市営住宅条例の一部を改正する条例",
+        "headline": "一部廃止する市営住宅の棟数・戸数を改める",
+        "summary": "希望ヶ丘市営住宅など3か所の一部を廃止するため、条例に記載する棟数と戸数を変更します。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・179ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=179"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 19,
+        "category": "条例",
+        "title": "郡山市道路占用料徴収条例等の一部を改正する条例",
+        "headline": "道路などを継続して使う場合の料金ルールを見直す",
+        "summary": "国の道路法施行令の改正に合わせ、道路の一部を使用する場合の料金を定める条例などを改めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・180ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=180"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 20,
+        "category": "条例",
+        "title": "郡山市屋外広告物条例の一部を改正する条例",
+        "headline": "屋外広告物の表示規制の一部を緩和する",
+        "summary": "命名権を導入した施設と同種の施設との扱いをそろえるため、広告の表示規制の一部を緩め、手数料を免除する規定を加えます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・190ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=190"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 21,
+        "category": "条例",
+        "title": "郡山市水道事業給水条例等の一部を改正する条例",
+        "headline": "災害時にほかの水道事業者も復旧工事をできるようにする",
+        "summary": "非常時に市外などの水道事業者が給水装置や排水設備の工事を行えるよう、市のルールを整えます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・192ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=192"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 22,
+        "category": "条例",
+        "title": "郡山市奨学資金給与条例及び郡山市篤志奨学資金給与条例の一部を改正する条例",
+        "headline": "市の奨学金の支給額を見直す",
+        "summary": "市の奨学金と、寄付などをもとにした篤志奨学金の支給額を変更します。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・197ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=197"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 23,
+        "category": "条例",
+        "title": "郡山市図書館条例の一部を改正する条例",
+        "headline": "市立図書館の館外利用の手続きを見直す",
+        "summary": "図書館の資料を館外で利用する際の手続きの見直しに合わせ、市の条例を改めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・198ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=198"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 24,
+        "category": "契約",
+        "title": "工事請負契約について",
+        "headline": "徳定川の学園区間の河川改修工事を契約する",
+        "summary": "徳定川の学園区間の河川改修工事を事業者へ発注するため、市が工事の請負契約を結びます。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・200ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=200"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 25,
+        "category": "その他",
+        "title": "財産の処分について",
+        "headline": "日和田町字原にある市の土地を売る",
+        "summary": "日和田町字原19番22を含む24筆の市有地を売却します。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・201ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=201"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "category": "その他",
+        "title": "和解及び債権の放棄について",
+        "headline": "ファミリー・サポート・センターの委託料で払い過ぎた消費税について和解する",
+        "summary": "ファミリー・サポート・センターの委託は非課税でしたが、市は消費税分を含めて支払っていました。対象となる直近5年分を受託者が返し、5年を超える分は市が返還を求めない内容で和解します。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・202ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=202"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "category": "その他",
+        "title": "和解及び債権の放棄について",
+        "headline": "一時預かりと地域子育て支援拠点の委託料で払い過ぎた消費税について和解する",
+        "summary": "一時預かりと地域子育て支援拠点の委託は非課税でしたが、市は消費税分を含めて支払っていました。対象となる直近5年分を受託者が返し、5年を超える分は市が返還を求めない内容で和解します。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・205ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=205"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "category": "その他",
+        "title": "和解及び債権の放棄について",
+        "headline": "産前・産後ヘルパー派遣の委託料で払い過ぎた消費税について和解する",
+        "summary": "産前・産後ヘルパー派遣の委託は非課税でしたが、市は消費税分を含めて支払っていました。対象となる直近5年分を受託者が返し、5年を超える分は市が返還を求めない内容で和解します。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・207ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=207"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "category": "その他",
+        "title": "和解及び債権の放棄について",
+        "headline": "一時預かりの委託料で払い過ぎた消費税について和解する",
+        "summary": "一時預かりの委託は非課税でしたが、市は消費税分を含めて支払っていました。対象となる直近5年分を受託者が返し、5年を超える分は市が返還を求めない内容で和解します。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・210ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=210"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 30,
+        "category": "その他",
+        "title": "和解及び債権の放棄について",
+        "headline": "病児保育の委託料で払い過ぎた消費税について和解する",
+        "summary": "病児保育の委託は非課税でしたが、市は消費税分を含めて支払っていました。対象となる直近5年分を受託者が返し、5年を超える分は市が返還を求めない内容で和解します。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・212ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=212"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 31,
+        "category": "その他",
+        "title": "和解及び債権の放棄について",
+        "headline": "病児保育の委託料で払い過ぎた消費税について和解する",
+        "summary": "病児保育の委託は非課税でしたが、市は消費税分を含めて支払っていました。対象となる直近5年分を受託者が返し、5年を超える分は市が返還を求めない内容で和解します。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・214ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=214"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 32,
+        "category": "その他",
+        "title": "和解及び債権の放棄について",
+        "headline": "病児保育の委託料で払い過ぎた消費税について和解する",
+        "summary": "病児保育の委託は非課税でしたが、市は消費税分を含めて支払っていました。対象となる直近5年分を受託者が返し、5年を超える分は市が返還を求めない内容で和解します。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・216ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=216"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 33,
+        "category": "その他",
+        "title": "和解及び債権の放棄について",
+        "headline": "病児保育の委託料で払い過ぎた消費税について和解する",
+        "summary": "病児保育の委託は非課税でしたが、市は消費税分を含めて支払っていました。対象となる直近5年分を受託者が返し、5年を超える分は市が返還を求めない内容で和解します。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・218ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=218"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 34,
+        "category": "その他",
+        "title": "損害賠償の額を定めることについて",
+        "headline": "伊賀河原の舗装工事の契約解除に伴う賠償額を決める",
+        "summary": "区画整理事業の舗装工事契約を解除したことによる損害について、市が支払う賠償額を決めます。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・220ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=220"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 35,
+        "category": "その他",
+        "title": "市道路線の認定について",
+        "headline": "道路を新たに市道として認める",
+        "summary": "議案書に記載された道路の路線を、市が管理する市道として新たに認めます。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・221ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=221"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 36,
+        "category": "その他",
+        "title": "市道路線の変更について",
+        "headline": "市道の路線を変更する",
+        "summary": "議案書に記載された市道について、路線を変更します。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・228ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=228"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 37,
+        "category": "その他",
+        "title": "市道路線の廃止について",
+        "headline": "市道の路線を廃止する",
+        "summary": "議案書に記載された路線について、市道としての指定を廃止します。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・237ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=237"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・3ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=3"
+          }
+        ]
+      },
+      {
+        "number": 38,
+        "category": "契約",
+        "title": "特定事業契約について",
+        "headline": "中学校の給食センターを整備・運営する契約を結ぶ",
+        "summary": "民間の資金やノウハウを活用するPFI方式で、中学校給食センターを整備・運営する事業の契約を結びます。",
+        "result": "可決（賛成多数）",
+        "references": [
+          {
+            "label": "議案書（令和7年度補正予算案等）（PDF・239ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117255.pdf#page=239"
+          },
+          {
+            "label": "議決結果（3月6日）（PDF・3ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118096.pdf#page=3"
+          }
+        ]
+      },
       {
         "number": 39,
         "category": "予算",
@@ -358,15 +3098,523 @@
         "references": [
           {
             "label": "令和8年度当初予算の概要（PDF・76ページ）",
-            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/116847.pdf#page=76"
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117243.pdf#page=76"
           },
           {
             "label": "令和8年度当初予算の概要（PDF・84ページ）",
-            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/116847.pdf#page=84"
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117243.pdf#page=84"
           },
           {
-            "label": "議決結果（3月19日・PDF）",
+            "label": "議決結果（3月19日）（PDF・1ページ）",
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=1"
+          },
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・4ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=4"
+          }
+        ]
+      },
+      {
+        "number": 40,
+        "category": "予算",
+        "title": "令和8年度郡山市国民健康保険特別会計予算",
+        "headline": "国民健康保険の特別会計の令和8年度予算を決める",
+        "summary": "国民健康保険の特別会計の令和8年度の収入と支出の予算を、それぞれ275億7,870万1千円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・219ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=219"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 41,
+        "category": "予算",
+        "title": "令和8年度郡山市後期高齢者医療特別会計予算",
+        "headline": "後期高齢者医療の特別会計の令和8年度予算を決める",
+        "summary": "後期高齢者医療の特別会計の令和8年度の収入と支出の予算を、それぞれ51億1,365万円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・258ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=258"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 42,
+        "category": "予算",
+        "title": "令和8年度郡山市介護保険特別会計予算",
+        "headline": "介護保険の特別会計の令和8年度予算を決める",
+        "summary": "介護保険の特別会計の令和8年度の収入と支出の予算を、それぞれ287億3,239万3千円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・278ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=278"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 43,
+        "category": "予算",
+        "title": "令和8年度郡山市公共用地先行取得事業特別会計予算",
+        "headline": "公共用地先行取得事業の特別会計の令和8年度予算を決める",
+        "summary": "公共用地先行取得事業の特別会計の令和8年度の収入と支出の予算を、それぞれ508万7千円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・315ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=315"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 44,
+        "category": "予算",
+        "title": "令和8年度郡山市県中都市計画荒井北井土地区画整理事業特別会計予算",
+        "headline": "荒井北井土地区画整理事業の特別会計の令和8年度予算を決める",
+        "summary": "荒井北井土地区画整理事業の特別会計の令和8年度の収入と支出の予算を、それぞれ25万5千円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・323ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=323"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 45,
+        "category": "予算",
+        "title": "令和8年度郡山市県中都市計画富田第二土地区画整理事業特別会計予算",
+        "headline": "富田第二土地区画整理事業の特別会計の令和8年度予算を決める",
+        "summary": "富田第二土地区画整理事業の特別会計の令和8年度の収入と支出の予算を、それぞれ1,701万9千円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・331ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=331"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 46,
+        "category": "予算",
+        "title": "令和8年度郡山市県中都市計画伊賀河原土地区画整理事業特別会計予算",
+        "headline": "伊賀河原土地区画整理事業の特別会計の令和8年度予算を決める",
+        "summary": "伊賀河原土地区画整理事業の特別会計の令和8年度の収入と支出の予算を、それぞれ11億1,951万5千円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・340ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=340"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 47,
+        "category": "予算",
+        "title": "令和8年度郡山市県中都市計画徳定土地区画整理事業特別会計予算",
+        "headline": "徳定土地区画整理事業の特別会計の令和8年度予算を決める",
+        "summary": "徳定土地区画整理事業の特別会計の令和8年度の収入と支出の予算を、それぞれ5億4,028万1千円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・358ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=358"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 48,
+        "category": "予算",
+        "title": "令和8年度郡山市県中都市計画大町土地区画整理事業特別会計予算",
+        "headline": "大町土地区画整理事業の特別会計の令和8年度予算を決める",
+        "summary": "大町土地区画整理事業の特別会計の令和8年度の収入と支出の予算を、それぞれ7億5,110万7千円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・376ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=376"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 49,
+        "category": "予算",
+        "title": "令和8年度郡山市駐車場事業特別会計予算",
+        "headline": "駐車場事業の特別会計の令和8年度予算を決める",
+        "summary": "駐車場事業の特別会計の令和8年度の収入と支出の予算を、それぞれ1億9,671万1千円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・396ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=396"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 50,
+        "category": "予算",
+        "title": "令和8年度郡山市県中都市計画郡山駅西口市街地再開発事業特別会計予算",
+        "headline": "郡山駅西口市街地再開発事業の特別会計の令和8年度予算を決める",
+        "summary": "郡山駅西口市街地再開発事業の特別会計の令和8年度の収入と支出の予算を、それぞれ2,288万6千円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・406ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=406"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 51,
+        "category": "予算",
+        "title": "令和8年度郡山市総合地方卸売市場特別会計予算",
+        "headline": "総合地方卸売市場の特別会計の令和8年度予算を決める",
+        "summary": "総合地方卸売市場の特別会計の令和8年度の収入と支出の予算を、それぞれ7億6,178万3千円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・414ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=414"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 52,
+        "category": "予算",
+        "title": "令和8年度郡山市工業団地開発事業特別会計予算",
+        "headline": "工業団地開発事業の特別会計の令和8年度予算を決める",
+        "summary": "工業団地開発事業の特別会計の令和8年度の収入と支出の予算を、それぞれ6億7,634万5千円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・434ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=434"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 53,
+        "category": "予算",
+        "title": "令和8年度郡山市熱海温泉事業特別会計予算",
+        "headline": "熱海温泉事業の特別会計の令和8年度予算を決める",
+        "summary": "熱海温泉事業の特別会計の令和8年度の収入と支出の予算を、それぞれ5億7,905万4千円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・446ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=446"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 54,
+        "category": "予算",
+        "title": "令和8年度郡山市母子父子寡婦福祉資金貸付金特別会計予算",
+        "headline": "母子父子寡婦福祉資金貸付金の特別会計の令和8年度予算を決める",
+        "summary": "母子父子寡婦福祉資金貸付金の特別会計の令和8年度の収入と支出の予算を、それぞれ1,504万円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・466ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=466"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 55,
+        "category": "予算",
+        "title": "令和8年度郡山市多田野財産区特別会計予算",
+        "headline": "多田野財産区の特別会計の令和8年度予算を決める",
+        "summary": "多田野財産区の特別会計の令和8年度の収入と支出の予算を、それぞれ562万円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・477ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=477"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 56,
+        "category": "予算",
+        "title": "令和8年度郡山市河内財産区特別会計予算",
+        "headline": "河内財産区の特別会計の令和8年度予算を決める",
+        "summary": "河内財産区の特別会計の令和8年度の収入と支出の予算を、それぞれ1,856万円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・490ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=490"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 57,
+        "category": "予算",
+        "title": "令和8年度郡山市月形財産区特別会計予算",
+        "headline": "月形財産区の特別会計の令和8年度予算を決める",
+        "summary": "月形財産区の特別会計の令和8年度の収入と支出の予算を、それぞれ89万円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・502ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=502"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 58,
+        "category": "予算",
+        "title": "令和8年度郡山市舟津財産区特別会計予算",
+        "headline": "舟津財産区の特別会計の令和8年度予算を決める",
+        "summary": "舟津財産区の特別会計の令和8年度の収入と支出の予算を、それぞれ2,393万9千円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・512ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=512"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 59,
+        "category": "予算",
+        "title": "令和8年度郡山市舘財産区特別会計予算",
+        "headline": "舘財産区の特別会計の令和8年度予算を決める",
+        "summary": "舘財産区の特別会計の令和8年度の収入と支出の予算を、それぞれ1,823万3千円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・524ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=524"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 60,
+        "category": "予算",
+        "title": "令和8年度郡山市浜路財産区特別会計予算",
+        "headline": "浜路財産区の特別会計の令和8年度予算を決める",
+        "summary": "浜路財産区の特別会計の令和8年度の収入と支出の予算を、それぞれ76万1千円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・536ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=536"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 61,
+        "category": "予算",
+        "title": "令和8年度郡山市横沢財産区特別会計予算",
+        "headline": "横沢財産区の特別会計の令和8年度予算を決める",
+        "summary": "横沢財産区の特別会計の令和8年度の収入と支出の予算を、それぞれ455万2千円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・547ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=547"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 62,
+        "category": "予算",
+        "title": "令和8年度郡山市中野財産区特別会計予算",
+        "headline": "中野財産区の特別会計の令和8年度予算を決める",
+        "summary": "中野財産区の特別会計の令和8年度の収入と支出の予算を、それぞれ430万円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・559ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=559"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 63,
+        "category": "予算",
+        "title": "令和8年度郡山市後田財産区特別会計予算",
+        "headline": "後田財産区の特別会計の令和8年度予算を決める",
+        "summary": "後田財産区の特別会計の令和8年度の収入と支出の予算を、それぞれ218万8千円と定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・570ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=570"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 64,
+        "category": "予算",
+        "title": "令和8年度郡山市水道事業会計予算",
+        "headline": "水道事業会計の令和8年度予算を決める",
+        "summary": "水道事業会計の令和8年度の運営と施設整備に使う予算を定めます。事業は140,456戸を見込んでいます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・581ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=581"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 65,
+        "category": "予算",
+        "title": "令和8年度郡山市簡易水道事業会計予算",
+        "headline": "簡易水道事業会計の令和8年度予算を決める",
+        "summary": "簡易水道事業会計の令和8年度の運営と施設整備に使う予算を定めます。事業は1,065戸を見込んでいます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・619ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=619"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 66,
+        "category": "予算",
+        "title": "令和8年度郡山市下水道事業会計予算",
+        "headline": "下水道事業会計の令和8年度予算を決める",
+        "summary": "下水道事業会計の令和8年度の運営と施設整備に使う予算を定めます。事業は114,226戸を見込んでいます。",
+        "result": "原案可決（賛成多数）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・646ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=646"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 67,
+        "category": "予算",
+        "title": "令和8年度郡山市農業集落排水事業会計予算",
+        "headline": "農業集落排水事業会計の令和8年度予算を決める",
+        "summary": "農業集落排水事業会計の令和8年度の運営と施設整備に使う予算を定めます。事業は4,304戸を見込んでいます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・691ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=691"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=2"
           }
         ]
       },
@@ -380,10 +3628,50 @@
         "references": [
           {
             "label": "令和8年度当初予算の概要（PDF・84ページ）",
-            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/116847.pdf#page=84"
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117243.pdf#page=84"
           },
           {
-            "label": "議決結果（3月19日・PDF）",
+            "label": "議決結果（3月19日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=2"
+          },
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・753ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=753"
+          }
+        ]
+      },
+      {
+        "number": 69,
+        "category": "条例",
+        "title": "郡山市高年齢者等就業支援団体認定審査会条例の一部を改正する条例",
+        "headline": "高齢者などの就業を支援する団体の審査ルールを整える",
+        "summary": "国の地方自治法施行規則の改正に合わせ、市の認定審査会に関する条例を改めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・759ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=759"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・2ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 70,
+        "category": "条例",
+        "title": "郡山市行政財産使用料条例の一部を改正する条例",
+        "headline": "市の行政財産を使う際の料金の計算方法を見直す",
+        "summary": "市庁舎など行政のために使う市の財産を利用するときの使用料について、計算式を変更します。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・760ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=760"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・2ページ）",
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=2"
           }
         ]
@@ -398,11 +3686,69 @@
         "references": [
           {
             "label": "令和8年度当初予算の概要（PDF・84ページ）",
-            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/116847.pdf#page=84"
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117243.pdf#page=84"
           },
           {
-            "label": "議決結果（3月19日・PDF）",
+            "label": "議決結果（3月19日）（PDF・2ページ）",
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=2"
+          },
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・762ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=762"
+          }
+        ]
+      },
+      {
+        "number": 72,
+        "category": "条例",
+        "title": "郡山市乳児等通園支援事業に関する条例の一部を改正する条例",
+        "headline": "こども誰でも通園制度を実施する施設を増やす",
+        "summary": "乳幼児が保育施設を利用できる乳児等通園支援事業について、実施施設を追加するため条例を改めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・991ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=991"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・3ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=3"
+          }
+        ]
+      },
+      {
+        "number": 73,
+        "category": "条例",
+        "title": "郡山市特定乳児等通園支援事業の運営に関する基準を定める条例",
+        "headline": "こども誰でも通園制度を運営する事業者の基準を決める",
+        "summary": "国の法律の改正を受け、給付の対象となる乳児等通園支援事業の運営基準を定めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・992ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=992"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・3ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=3"
+          }
+        ]
+      },
+      {
+        "number": 74,
+        "category": "条例",
+        "title": "郡山市敬老祝金支給条例の一部を改正する条例",
+        "headline": "敬老祝金を贈る年齢や金額を見直す",
+        "summary": "長寿を祝って市が支給する敬老祝金について、対象となる年齢と支給額を改めます。",
+        "result": "原案可決（賛成多数）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・1001ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=1001"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・3ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=3"
           }
         ]
       },
@@ -416,10 +3762,247 @@
         "references": [
           {
             "label": "令和8年度当初予算の概要（PDF・85ページ）",
-            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/116847.pdf#page=85"
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117243.pdf#page=85"
           },
           {
-            "label": "議決結果（3月19日・PDF）",
+            "label": "議決結果（3月19日）（PDF・3ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=3"
+          },
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・1003ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=1003"
+          }
+        ]
+      },
+      {
+        "number": 76,
+        "category": "条例",
+        "title": "郡山市病院及び介護医療院条例の一部を改正する条例",
+        "headline": "郡山市医療介護病院の診療時間などを変える",
+        "summary": "市が設置する医療介護病院の診療時間等を変更します。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・1006ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=1006"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・3ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=3"
+          }
+        ]
+      },
+      {
+        "number": 77,
+        "category": "条例",
+        "title": "郡山市自殺対策基本条例の一部を改正する条例",
+        "headline": "自殺を防ぐ市の取り組みのルールを改める",
+        "summary": "国の自殺対策基本法の改正に合わせ、市が自殺対策を進めるための条例を見直します。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・1007ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=1007"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・3ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=3"
+          }
+        ]
+      },
+      {
+        "number": 78,
+        "category": "条例",
+        "title": "郡山市総合地方卸売市場条例の一部を改正する条例",
+        "headline": "郡山市の卸売市場の条例を改める",
+        "summary": "国の卸売市場法の改正に合わせ、総合地方卸売市場に関する市のルールを整えます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・1011ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=1011"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・3ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=3"
+          }
+        ]
+      },
+      {
+        "number": 79,
+        "category": "条例",
+        "title": "郡山市消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例",
+        "headline": "消防団の体制や団員に関するルールを見直す",
+        "summary": "昼間の消防力を維持し、団員を確保できるよう、消防団の組織や団員に関する条例を改めます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・1012ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=1012"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・3ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=3"
+          }
+        ]
+      },
+      {
+        "number": 80,
+        "category": "契約",
+        "title": "包括外部監査契約について",
+        "headline": "市の仕事を点検する外部監査の契約を結ぶ",
+        "summary": "市の事務を外部の専門家が監査するため、包括外部監査の契約を結びます。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・1014ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=1014"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・3ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=3"
+          }
+        ]
+      },
+      {
+        "number": 81,
+        "category": "その他",
+        "title": "土地改良事業計画の概要について",
+        "headline": "農業用ため池の鎌倉池を整備する計画の概要を決める",
+        "summary": "防災上重要な農業用ため池である鎌倉池の土地改良事業を進めるため、計画の概要を議会で決めます。",
+        "result": "可決（全会一致）",
+        "references": [
+          {
+            "label": "議案書（令和8年度予算案等）（PDF・1015ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118507.pdf#page=1015"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・3ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=3"
+          }
+        ]
+      },
+      {
+        "number": 82,
+        "category": "予算",
+        "title": "令和7年度郡山市一般会計補正予算（第13号）",
+        "headline": "一般会計の予算を見直す",
+        "summary": "一般会計の令和7年度予算を、収入と支出それぞれ34億6,425万7千円増やす内容です。変更後はそれぞれ1,582億4,163万2千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "3月12日提出・令和7年度分の議案書（PDF・3ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118470.pdf#page=3"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・3ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=3"
+          }
+        ]
+      },
+      {
+        "number": 83,
+        "category": "予算",
+        "title": "令和8年度郡山市一般会計補正予算（第1号）",
+        "headline": "一般会計の予算を見直す",
+        "summary": "一般会計の令和8年度予算を、収入と支出それぞれ30億9,913万1千円減らす内容です。変更後はそれぞれ1,416億2,086万9千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "3月12日提出・令和8年度分の議案書（PDF・3ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118469.pdf#page=3"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・3ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=3"
+          }
+        ]
+      },
+      {
+        "number": 84,
+        "category": "予算",
+        "title": "令和7年度郡山市一般会計補正予算（第14号）",
+        "headline": "一般会計の予算を見直す",
+        "summary": "一般会計の令和7年度予算を、収入と支出それぞれ9,040万1千円増やす内容です。変更後はそれぞれ1,583億3,203万3千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "3月19日提出・令和7年度分の議案書（PDF・3ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118782.pdf#page=3"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・3ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=3"
+          }
+        ]
+      },
+      {
+        "number": 85,
+        "category": "予算",
+        "title": "令和8年度郡山市一般会計補正予算（第2号）",
+        "headline": "一般会計の予算を見直す",
+        "summary": "一般会計の令和8年度予算を、収入と支出それぞれ7,626万2千円減らす内容です。変更後はそれぞれ1,415億4,460万7千円です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "3月19日提出・令和8年度分の議案書（PDF・3ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118781.pdf#page=3"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・3ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=3"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "kind": "council",
+        "category": "議会規則",
+        "title": "郡山市議会会議規則の一部を改正する規則",
+        "headline": "市議会の会議規則を改める",
+        "summary": "市議会の会議や議事の進め方を定めた規則の一部を改める議会案です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議決結果（2月19日）（PDF・1ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/117264.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "kind": "council",
+        "category": "意見書",
+        "title": "産業廃棄物最終処分場の設置許可に係る意見書",
+        "headline": "産業廃棄物処分場の設置許可に関する意見書を出す",
+        "summary": "田村町の処分場計画をめぐる生活環境への懸念を踏まえ、住民への説明や環境保全に関して国に対応を求める意見書です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議会提出の意見書（PDF）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118778.pdf"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・3ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=3"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "kind": "council",
+        "category": "意見書",
+        "title": "福島県最低賃金の引き上げと早期発効を求める意見書",
+        "headline": "福島県の最低賃金の引き上げと早期適用を求める",
+        "summary": "県の最低賃金を継続して引き上げ、改定を早く適用できるよう国に求める意見書です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "議会提出の意見書（PDF）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118779.pdf"
+          },
+          {
+            "label": "議決結果（3月19日）（PDF・3ページ）",
             "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=3"
           }
         ]

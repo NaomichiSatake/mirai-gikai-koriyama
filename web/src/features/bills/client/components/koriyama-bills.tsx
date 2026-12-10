@@ -10,13 +10,19 @@ function normalize(text: string) {
 
 const sessions = sessionData.map((session) => ({
   ...session,
-  bills: session.bills.map((bill) => ({
-    ...bill,
-    numberLabel: `議案第${bill.number}号`,
-    searchText: normalize(
-      `議案第${bill.number}号 議第${bill.number}号 ${bill.category} ${bill.title} ${bill.headline} ${bill.summary}`
-    ),
-  })),
+  categories: [...new Set(session.bills.map((bill) => bill.category))],
+  bills: session.bills.map((bill) => {
+    const isCouncilBill = "kind" in bill && bill.kind === "council";
+    const numberLabel = `${isCouncilBill ? "議会案" : "議案"}第${bill.number}号`;
+    return {
+      ...bill,
+      anchor: `${isCouncilBill ? "council-bill" : "bill"}-${bill.number}`,
+      numberLabel,
+      searchText: normalize(
+        `${numberLabel} ${isCouncilBill ? "議会案" : `議第${bill.number}号`} ${bill.category} ${bill.title} ${bill.headline} ${bill.summary}`
+      ),
+    };
+  }),
 }));
 
 export function KoriyamaBills() {
@@ -64,7 +70,7 @@ export function KoriyamaBills() {
         </div>
         <p className="mt-3 text-sm">{session.dates}</p>
         <p className="mt-1 text-sm">
-          市長提出議案のうち主なものを掲載しています。
+          公表された市長提出議案・議会提出議案を掲載しています。
           {session.note && <span className="block">{session.note}</span>}
         </p>
         <div role="search" className="mt-6 flex flex-wrap gap-3">
@@ -92,21 +98,23 @@ export function KoriyamaBills() {
               className="min-w-0 rounded-md border bg-card p-2"
             >
               <option value="">すべて</option>
-              <option value="予算">予算</option>
-              <option value="条例">条例</option>
+              {session.categories.map((item) => (
+                <option key={item} value={item}>
+                  {item}
+                </option>
+              ))}
             </select>
           </div>
         </div>
         <p role="status" className="my-3 text-sm">
           {session.label}の議案 {filtered.length}件
+          {filtered.length !== session.bills.length &&
+            `（全${session.bills.length}件）`}
         </p>
         {filtered.length ? (
           <ul className="divide-y border-y bg-card">
             {filtered.map((bill) => (
-              <li
-                id={`bill-${bill.number}`}
-                key={`${session.id}-${bill.number}`}
-              >
+              <li id={bill.anchor} key={`${session.id}-${bill.anchor}`}>
                 <article className="px-4 py-4 sm:px-5">
                   <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-mirai-text-secondary">
                     <span>{bill.numberLabel}</span>
