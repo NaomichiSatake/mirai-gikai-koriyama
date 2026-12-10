@@ -2,27 +2,34 @@
 
 import { useId, useState } from "react";
 import { Container } from "@/components/layouts/container";
-import data from "../../shared/koriyama-bills.json";
+import sessionData from "../../shared/koriyama-bills.json";
 
 function normalize(text: string) {
   return text.normalize("NFKC").trim().toLocaleLowerCase("ja");
 }
 
-const bills = data.bills.map((bill) => ({
-  ...bill,
-  numberLabel: `議案第${bill.number}号`,
-  searchText: normalize(
-    `議案第${bill.number}号 議第${bill.number}号 ${bill.category} ${bill.title} ${bill.headline} ${bill.summary}`
-  ),
+const sessions = sessionData.map((session) => ({
+  ...session,
+  bills: session.bills.map((bill) => ({
+    ...bill,
+    numberLabel: `議案第${bill.number}号`,
+    searchText: normalize(
+      `議案第${bill.number}号 議第${bill.number}号 ${bill.category} ${bill.title} ${bill.headline} ${bill.summary}`
+    ),
+  })),
 }));
 
 export function KoriyamaBills() {
+  const sessionId = useId();
   const queryId = useId();
   const categoryId = useId();
+  const [selectedSessionId, setSelectedSessionId] = useState(sessions[0].id);
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("");
+  const session =
+    sessions.find(({ id }) => id === selectedSessionId) ?? sessions[0];
   const words = normalize(query).split(/\s+/).filter(Boolean);
-  const filtered = bills.filter(
+  const filtered = session.bills.filter(
     (bill) =>
       (!category || bill.category === category) &&
       words.every((word) => bill.searchText.includes(word))
@@ -32,11 +39,33 @@ export function KoriyamaBills() {
     <Container className="py-12">
       <section id="bills" aria-labelledby="session-heading">
         <h2 id="session-heading" className="text-2xl font-bold">
-          令和8年12月定例会
+          定例会の議案
         </h2>
-        <p className="mt-1 text-sm">2026年11月27日〜12月14日（会期予定）</p>
-        <p className="mt-2 text-sm">
-          市長提出議案のうち主なものを掲載しています。資料確認日 2026年12月10日
+        <div className="mt-4 grid max-w-md gap-1">
+          <label htmlFor={sessionId} className="text-sm font-bold">
+            定例会を選ぶ
+          </label>
+          <select
+            id={sessionId}
+            value={session.id}
+            onChange={(event) => {
+              setSelectedSessionId(event.target.value);
+              setQuery("");
+              setCategory("");
+            }}
+            className="min-h-10 min-w-0 rounded-md border bg-card p-2"
+          >
+            {sessions.map(({ id, label }) => (
+              <option key={id} value={id}>
+                {label}
+              </option>
+            ))}
+          </select>
+        </div>
+        <p className="mt-3 text-sm">{session.dates}</p>
+        <p className="mt-1 text-sm">
+          市長提出議案のうち主なものを掲載しています。
+          {session.note && <span className="block">{session.note}</span>}
         </p>
         <div role="search" className="mt-6 flex flex-wrap gap-3">
           <div className="grid min-w-0 flex-[3_1_10rem] gap-1">
@@ -69,18 +98,22 @@ export function KoriyamaBills() {
           </div>
         </div>
         <p role="status" className="my-3 text-sm">
-          {filtered.length}件の議案
+          {session.label}の議案 {filtered.length}件
         </p>
         {filtered.length ? (
           <ul className="divide-y border-y bg-card">
             {filtered.map((bill) => (
-              <li id={`bill-${bill.number}`} key={bill.number}>
+              <li
+                id={`bill-${bill.number}`}
+                key={`${session.id}-${bill.number}`}
+              >
                 <article className="px-4 py-4 sm:px-5">
                   <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-mirai-text-secondary">
                     <span>{bill.numberLabel}</span>
                     <span className="rounded bg-mirai-gradient px-2 py-0.5 font-bold text-primary">
                       {bill.category}
                     </span>
+                    {"result" in bill && <span>{bill.result}</span>}
                   </div>
                   <h3 className="mt-1.5 text-base leading-snug font-bold sm:text-lg">
                     {bill.headline}
@@ -118,10 +151,10 @@ export function KoriyamaBills() {
           公式資料
         </h2>
         <p className="mt-1 text-sm">
-          議案の内容は郡山市が公表した議案資料をもとに要約しています。
+          {session.label}の議案を、郡山市が公表した資料をもとに要約しています。
         </p>
         <ul className="mt-2 space-y-1 text-primary underline">
-          {data.sources.map((source) => (
+          {session.sources.map((source) => (
             <li key={source.url}>
               <a href={source.url}>{source.label} ↗</a>
             </li>

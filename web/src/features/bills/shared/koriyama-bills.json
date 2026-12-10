@@ -1,112 +1,429 @@
-{
-  "bills": [
-    {
-      "number": 173,
-      "category": "予算",
-      "title": "令和8年度郡山市一般会計補正予算（第8号）",
-      "headline": "大雨への備えや子どもの救急医療に予算を追加する",
-      "summary": "市の主な予算を12億6,794万5千円増やす案です。大雨で水がたまりやすい道路に看板を置く費用や、太田西ノ内病院に休日・夜間の小児救急の拠点を開く準備費などを盛り込んでいます。",
-      "references": [
-        {
-          "label": "提出議案の概要（PDF・23・25ページ）",
-          "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133569.pdf#page=23"
-        },
-        {
-          "label": "提出議案の概要（PDF・12ページ）",
-          "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133569.pdf#page=12"
-        },
-        {
-          "label": "提出議案の概要（PDF・14ページ）",
-          "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133569.pdf#page=14"
-        }
-      ]
-    },
-    {
-      "number": 191,
-      "category": "条例",
-      "title": "郡山市公共施設等の使用料の返還の見直しに伴う関係条例の整備に関する条例",
-      "headline": "公共施設の予約を取り消すときのルールをそろえる",
-      "summary": "公民館など、似た施設のキャンセル料のルールをそろえる案です。早く取り消すほど負担が軽くなるようにし、大きなホールなどには別の期限を設けます。",
-      "references": [
-        {
-          "label": "提出議案の概要（PDF・22・25ページ）",
-          "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133569.pdf#page=22"
-        }
-      ]
-    },
-    {
-      "number": 192,
-      "category": "条例",
-      "title": "郡山市休日・夜間急病センター条例の一部を改正する条例",
-      "headline": "休日・夜間急病センターの診療時間などを必要に応じて変えられるようにする",
-      "summary": "緊急時などに、センターで診る病気の種類や診療日、時間を変えられるようにする案です。たとえば、感染症が流行したときに診療時間を延ばせるようになります。",
-      "references": [
-        {
-          "label": "提出議案の概要（PDF・22・26ページ）",
-          "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133569.pdf#page=22"
-        }
-      ]
-    },
-    {
-      "number": 193,
-      "category": "条例",
-      "title": "郡山市産業廃棄物最終処分場の設置及び管理の適正化等に関する条例",
-      "headline": "産業廃棄物の処分場を造る事業者に住民説明会を義務づける",
-      "summary": "事業で出たごみを埋め立てる施設を造る際に、事業者が住民向けの説明会を開くことを義務づける案です。周辺の環境を守るため、事業者には住民との取り決めを結ぶよう努めてもらい、市も話し合いを支援します。",
-      "references": [
-        {
-          "label": "提出議案の概要（PDF・21・26ページ）",
-          "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133569.pdf#page=21"
-        }
-      ]
-    },
-    {
-      "number": 194,
-      "category": "条例",
-      "title": "郡山市立学校条例等の一部を改正する条例の一部を改正する条例",
-      "headline": "明健小学校に給食を作る共同調理場を設ける",
-      "summary": "明健小学校に学校給食の共同調理場を新たに設けるため、市の条例を変える案です。市の資料では、令和9年4月1日からの施行を予定しています。",
-      "references": [
-        {
-          "label": "提出議案の概要（PDF・26ページ）",
-          "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133569.pdf#page=26"
-        }
-      ]
-    },
-    {
-      "number": 202,
-      "category": "予算",
-      "title": "令和8年度郡山市一般会計補正予算（第9号）",
-      "headline": "12月8日に市の予算をさらに約8億3,200万円増やす案を提出",
-      "summary": "市の主な予算を8億3,197万7千円増やす案です。増額後は1,501億9,342万7千円になります。追加分のうち8億3,000万円を、市が年度ごとのお金の過不足を調整するために積み立てている基金から取り崩します。",
-      "references": [
-        {
-          "label": "12月8日提出の議案書（PDF・3〜6ページ）",
-          "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134341.pdf#page=3"
-        }
-      ]
-    }
-  ],
-  "sources": [
-    {
-      "label": "令和8年12月定例会の会議日程・関係情報",
-      "url": "https://www.city.koriyama.lg.jp/site/gikai/18345.html"
-    },
-    {
-      "label": "市長提出議案の概要・議案書の一覧",
-      "url": "https://www.city.koriyama.lg.jp/soshiki/25/199146.html"
-    },
-    {
-      "label": "提出議案の概要（PDF）",
-      "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133569.pdf"
-    },
-    {
-      "label": "12月8日提出の議案書（PDF）",
-      "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134341.pdf"
-    },
-    {
-      "label": "郡山市議会の議決結果",
-      "url": "https://www.city.koriyama.lg.jp/site/gikai/2651.html"
-    }
-  ]
-}
+[
+  {
+    "id": "2026-12",
+    "label": "令和8年12月定例会",
+    "dates": "2026年11月27日〜12月14日（会期予定）",
+    "note": "資料確認日 2026年12月10日",
+    "bills": [
+      {
+        "number": 173,
+        "category": "予算",
+        "title": "令和8年度郡山市一般会計補正予算（第8号）",
+        "headline": "大雨への備えや子どもの救急医療に予算を追加する",
+        "summary": "市の主な予算を12億6,794万5千円増やす案です。大雨で水がたまりやすい道路に看板を置く費用や、太田西ノ内病院に休日・夜間の小児救急の拠点を開く準備費などを盛り込んでいます。",
+        "references": [
+          {
+            "label": "提出議案の概要（PDF・23・25ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133569.pdf#page=23"
+          },
+          {
+            "label": "提出議案の概要（PDF・12ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133569.pdf#page=12"
+          },
+          {
+            "label": "提出議案の概要（PDF・14ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133569.pdf#page=14"
+          }
+        ]
+      },
+      {
+        "number": 191,
+        "category": "条例",
+        "title": "郡山市公共施設等の使用料の返還の見直しに伴う関係条例の整備に関する条例",
+        "headline": "公共施設の予約を取り消すときのルールをそろえる",
+        "summary": "公民館など、似た施設のキャンセル料のルールをそろえる案です。早く取り消すほど負担が軽くなるようにし、大きなホールなどには別の期限を設けます。",
+        "references": [
+          {
+            "label": "提出議案の概要（PDF・22・25ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133569.pdf#page=22"
+          }
+        ]
+      },
+      {
+        "number": 192,
+        "category": "条例",
+        "title": "郡山市休日・夜間急病センター条例の一部を改正する条例",
+        "headline": "休日・夜間急病センターの診療時間などを必要に応じて変えられるようにする",
+        "summary": "緊急時などに、センターで診る病気の種類や診療日、時間を変えられるようにする案です。たとえば、感染症が流行したときに診療時間を延ばせるようになります。",
+        "references": [
+          {
+            "label": "提出議案の概要（PDF・22・26ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133569.pdf#page=22"
+          }
+        ]
+      },
+      {
+        "number": 193,
+        "category": "条例",
+        "title": "郡山市産業廃棄物最終処分場の設置及び管理の適正化等に関する条例",
+        "headline": "産業廃棄物の処分場を造る事業者に住民説明会を義務づける",
+        "summary": "事業で出たごみを埋め立てる施設を造る際に、事業者が住民向けの説明会を開くことを義務づける案です。周辺の環境を守るため、事業者には住民との取り決めを結ぶよう努めてもらい、市も話し合いを支援します。",
+        "references": [
+          {
+            "label": "提出議案の概要（PDF・21・26ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133569.pdf#page=21"
+          }
+        ]
+      },
+      {
+        "number": 194,
+        "category": "条例",
+        "title": "郡山市立学校条例等の一部を改正する条例の一部を改正する条例",
+        "headline": "明健小学校に給食を作る共同調理場を設ける",
+        "summary": "明健小学校に学校給食の共同調理場を新たに設けるため、市の条例を変える案です。市の資料では、令和9年4月1日からの施行を予定しています。",
+        "references": [
+          {
+            "label": "提出議案の概要（PDF・26ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133569.pdf#page=26"
+          }
+        ]
+      },
+      {
+        "number": 202,
+        "category": "予算",
+        "title": "令和8年度郡山市一般会計補正予算（第9号）",
+        "headline": "12月8日に市の予算をさらに約8億3,200万円増やす案を提出",
+        "summary": "市の主な予算を8億3,197万7千円増やす案です。増額後は1,501億9,342万7千円になります。追加分のうち8億3,000万円を、市が年度ごとのお金の過不足を調整するために積み立てている基金から取り崩します。",
+        "references": [
+          {
+            "label": "12月8日提出の議案書（PDF・3〜6ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134341.pdf#page=3"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "令和8年12月定例会の会議日程・関係情報",
+        "url": "https://www.city.koriyama.lg.jp/site/gikai/18345.html"
+      },
+      {
+        "label": "市長提出議案の概要・議案書の一覧",
+        "url": "https://www.city.koriyama.lg.jp/soshiki/25/199146.html"
+      },
+      {
+        "label": "提出議案の概要（PDF）",
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/133569.pdf"
+      },
+      {
+        "label": "12月8日提出の議案書（PDF）",
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/134341.pdf"
+      },
+      {
+        "label": "郡山市議会の議決結果",
+        "url": "https://www.city.koriyama.lg.jp/site/gikai/2651.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-09",
+    "label": "令和8年9月定例会",
+    "dates": "2026年9月2日〜10月1日",
+    "sources": [
+      {
+        "label": "市長提出議案の概要・議案書の一覧",
+        "url": "https://www.city.koriyama.lg.jp/soshiki/25/191248.html"
+      },
+      {
+        "label": "提出議案の概要（PDF）",
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129207.pdf"
+      },
+      {
+        "label": "議決結果（9月17日・PDF）",
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf"
+      },
+      {
+        "label": "議決結果（10月1日・PDF）",
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/131227.pdf"
+      }
+    ],
+    "bills": [
+      {
+        "number": 115,
+        "category": "予算",
+        "title": "令和8年度郡山市一般会計補正予算（第7号）",
+        "headline": "公共施設の予約システム更新などに予算を追加する",
+        "summary": "市の主な予算が52億8,789万7千円増えました。増額分には前年度からの繰り越しが含まれます。公共施設の予約をスマートフォンで済ませられるようにするため、システムの更新に向けて翌年度以降の支出を約束できる枠も設けました。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "提出議案の概要（PDF・6ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129207.pdf#page=6"
+          },
+          {
+            "label": "提出議案の概要（PDF・14ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129207.pdf#page=14"
+          },
+          {
+            "label": "提出議案の概要（PDF・16ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129207.pdf#page=16"
+          },
+          {
+            "label": "議決結果（9月17日・PDF）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 130,
+        "category": "条例",
+        "title": "郡山市行政手続等における情報通信の技術の利用に関する条例の一部を改正する条例",
+        "headline": "市の手続きの結果をオンラインで受け取れるようにする",
+        "summary": "市の手続きの結果を、希望する人が電子データで受け取れるようにルールを整えました。通知の一部だけを電子データで渡すこともできるようになりました。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "提出議案の概要（PDF・16ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129207.pdf#page=16"
+          },
+          {
+            "label": "議決結果（9月17日・PDF）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 133,
+        "category": "条例",
+        "title": "郡山市立学校条例等の一部を改正する条例",
+        "headline": "市立の小中学校や分校の廃止に合わせて条例を変える",
+        "summary": "宮城小、海老根小、御舘小、宮城中、御舘中と、熱海小の石筵分校の廃止に合わせて、市の条例を変更しました。施行日は令和9年4月1日です。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "提出議案の概要（PDF・17ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129207.pdf#page=17"
+          },
+          {
+            "label": "議決結果（9月17日・PDF）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 134,
+        "category": "条例",
+        "title": "郡山市保育所条例の一部を改正する条例",
+        "headline": "4か所の市立保育所の定員を段階的に減らす",
+        "summary": "令和11年度末に廃止する桃見台・御代田・針生・鶴見坦の4つの市立保育所について、令和9年度から毎年、受け入れ人数の上限を減らすことを決めました。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "提出議案の概要（PDF・17ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/129207.pdf#page=17"
+          },
+          {
+            "label": "議決結果（9月17日・PDF）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/130500.pdf#page=2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-06",
+    "label": "令和8年6月定例会",
+    "dates": "2026年6月15日〜6月30日",
+    "sources": [
+      {
+        "label": "市長提出議案の概要・議案書の一覧",
+        "url": "https://www.city.koriyama.lg.jp/soshiki/25/183318.html"
+      },
+      {
+        "label": "提出議案の概要（PDF）",
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124444.pdf"
+      },
+      {
+        "label": "議決結果（6月30日・PDF）",
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf"
+      }
+    ],
+    "bills": [
+      {
+        "number": 86,
+        "category": "予算",
+        "title": "令和8年度郡山市一般会計補正予算（第4号）",
+        "headline": "移住やふるさと納税の取り組み、クマの見守りに予算を追加する",
+        "summary": "市の主な予算を9億885万5千円増やしました。郡山市を出た人に転出理由を聞く調査や、ふるさと納税の取り組み、ツキノワグマの出没を追跡・監視する体制の強化などが含まれます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "提出議案の概要（PDF・6ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124444.pdf#page=6"
+          },
+          {
+            "label": "提出議案の概要（PDF・16ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124444.pdf#page=16"
+          },
+          {
+            "label": "提出議案の概要（PDF・17ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124444.pdf#page=17"
+          },
+          {
+            "label": "議決結果（6月30日・PDF）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 92,
+        "category": "条例",
+        "title": "郡山市乳児等通園支援事業に関する条例の一部を改正する条例",
+        "headline": "「こども誰でも通園制度」の実施ルールを整える",
+        "summary": "保育所などに通っていない小さな子どもが、保護者の就労の有無にかかわらず保育施設などを利用できる事業です。市がこの事業を行うために必要な条例を変更しました。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "提出議案の概要（PDF・17ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124444.pdf#page=17"
+          },
+          {
+            "label": "議決結果（6月30日・PDF）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=1"
+          },
+          {
+            "label": "郡山市のこども誰でも通園制度",
+            "url": "https://www.city.koriyama.lg.jp/site/kosodate/138303.html"
+          }
+        ]
+      },
+      {
+        "number": 94,
+        "category": "条例",
+        "title": "郡山市国民健康保険税条例の一部を改正する条例",
+        "headline": "国民健康保険税の税率や軽減の基準を見直す",
+        "summary": "国民健康保険の加入世帯が払う税金について、計算に使う税率、支払額の上限、所得に応じて負担を軽くする基準を変更しました。令和8年4月1日から適用されます。",
+        "result": "原案可決（賛成多数）",
+        "references": [
+          {
+            "label": "提出議案の概要（PDF・14ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124444.pdf#page=14"
+          },
+          {
+            "label": "提出議案の概要（PDF・18ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124444.pdf#page=18"
+          },
+          {
+            "label": "議決結果（6月30日・PDF）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 95,
+        "category": "条例",
+        "title": "郡山市介護保険条例の一部を改正する条例",
+        "headline": "介護保険料を特例で軽くするためのルールを整える",
+        "summary": "介護保険料を特例として減らしたり、支払いを免除したりする措置を行うため、市の条例を改正しました。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "提出議案の概要（PDF・18ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/124444.pdf#page=18"
+          },
+          {
+            "label": "議決結果（6月30日・PDF）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/125914.pdf#page=1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-03",
+    "label": "令和8年3月定例会",
+    "dates": "2026年2月19日〜3月19日",
+    "sources": [
+      {
+        "label": "市長提出議案の概要・議案書の一覧",
+        "url": "https://www.city.koriyama.lg.jp/soshiki/25/172530.html"
+      },
+      {
+        "label": "令和8年度当初予算の概要（PDF）",
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/116847.pdf"
+      },
+      {
+        "label": "議決結果（3月19日・PDF）",
+        "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf"
+      }
+    ],
+    "bills": [
+      {
+        "number": 39,
+        "category": "予算",
+        "title": "令和8年度郡山市一般会計予算",
+        "headline": "令和8年度の市の主な予算を決める",
+        "summary": "令和8年度の一般会計は1,447億2,000万円です。市は若者の地元定着、子育て支援、物価高騰への対応などを重点分野にしました。",
+        "result": "原案可決（賛成多数）",
+        "references": [
+          {
+            "label": "令和8年度当初予算の概要（PDF・76ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/116847.pdf#page=76"
+          },
+          {
+            "label": "令和8年度当初予算の概要（PDF・84ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/116847.pdf#page=84"
+          },
+          {
+            "label": "議決結果（3月19日・PDF）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "number": 68,
+        "category": "条例",
+        "title": "郡山市職員の勤務時間、休暇等に関する条例等の一部を改正する条例",
+        "headline": "市の職員に子育て部分休暇を新設する",
+        "summary": "子育てのために、勤務時間の一部を休める制度を新たに設けました。令和8年4月1日から施行されます。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "令和8年度当初予算の概要（PDF・84ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/116847.pdf#page=84"
+          },
+          {
+            "label": "議決結果（3月19日・PDF）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 71,
+        "category": "条例",
+        "title": "郡山市公共施設等の使用料及び各種証明書等の手数料の見直しに伴う関係条例の整備に関する条例",
+        "headline": "公共施設の利用料や証明書の手数料を見直す",
+        "summary": "施設やサービスを使う人と市全体との費用負担のあり方を見直し、市の施設を使う料金や証明書を発行する手数料などを改定しました。",
+        "result": "原案可決（賛成多数）",
+        "references": [
+          {
+            "label": "令和8年度当初予算の概要（PDF・84ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/116847.pdf#page=84"
+          },
+          {
+            "label": "議決結果（3月19日・PDF）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "number": 75,
+        "category": "条例",
+        "title": "郡山市犯罪被害者等支援条例",
+        "headline": "犯罪の被害にあった人や家族を支えるルールを作る",
+        "summary": "犯罪被害にあった人や家族などへの支援について、市の基本方針を定めました。市や市民、事業者が担う役割や、支援策の基本も定めています。",
+        "result": "原案可決（全会一致）",
+        "references": [
+          {
+            "label": "令和8年度当初予算の概要（PDF・85ページ）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/116847.pdf#page=85"
+          },
+          {
+            "label": "議決結果（3月19日・PDF）",
+            "url": "https://www.city.koriyama.lg.jp/uploaded/attachment/118874.pdf#page=3"
+          }
+        ]
+      }
+    ]
+  }
+]
