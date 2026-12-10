@@ -18,7 +18,12 @@ export default function MainGroupLayout({ children }: { children: ReactNode }) {
             href="/"
             className="flex max-w-full items-center gap-2 text-sm font-bold sm:text-base"
           >
-            <Image src="/koriyama/icon.png" width={32} height={32} alt="" />
+            <Image
+              src="/koriyama/site-icon.png"
+              width={32}
+              height={32}
+              alt=""
+            />
             {siteConfig.siteName}
           </Link>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">

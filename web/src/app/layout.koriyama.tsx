@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   ...(publicUrl && { metadataBase: new URL(publicUrl) }),
   title: siteConfig.siteName,
   description: siteConfig.siteDescription,
-  icons: { icon: "/koriyama/icon.png", apple: "/koriyama/icon.png" },
+  icons: { icon: "/koriyama/site-icon.png", apple: "/koriyama/site-icon.png" },
   manifest: "/koriyama/manifest.webmanifest",
   openGraph: {
     siteName: siteConfig.siteName,
