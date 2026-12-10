@@ -4,14 +4,15 @@ import type { ReactNode } from "react";
 import { Container } from "@/components/layouts/container";
 import { Footer } from "@/components/layouts/footer/footer";
 import { siteConfig } from "@/config/site.config";
+import { BillsLink } from "@/features/bills/client/components/bills-link";
 import { TextSizeSelect } from "@/lib/text-size/text-size-select";
 
 export default function MainGroupLayout({ children }: { children: ReactNode }) {
   return (
     <>
-      <a href="#bills" className="sr-only focus:not-sr-only">
+      <BillsLink className="sr-only focus:not-sr-only">
         議案一覧へ移動
-      </a>
+      </BillsLink>
       <header className="border-b border-border bg-card">
         <Container className="flex min-h-16 flex-wrap items-center justify-between gap-x-5 gap-y-2 py-2">
           <Link
@@ -32,7 +33,7 @@ export default function MainGroupLayout({ children }: { children: ReactNode }) {
               aria-label="メインメニュー"
               className="flex flex-wrap gap-3 text-sm font-bold text-primary"
             >
-              <a href="#bills">議案一覧</a>
+              <BillsLink>議案一覧</BillsLink>
               <a href="#sources">出典</a>
             </nav>
           </div>

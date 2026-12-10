@@ -1,6 +1,6 @@
 "use client";
 
-import { useId, useState } from "react";
+import { useEffect, useId, useState } from "react";
 import { Container } from "@/components/layouts/container";
 import sessionData from "../../shared/koriyama-bills.json";
 
@@ -32,6 +32,16 @@ export function KoriyamaBills() {
   const [selectedSessionId, setSelectedSessionId] = useState(sessions[0].id);
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("");
+
+  useEffect(() => {
+    if (window.location.hash !== "#bills") return;
+
+    document.getElementById("bills")?.scrollIntoView();
+    const url = new URL(window.location.href);
+    url.hash = "";
+    window.history.replaceState(window.history.state, "", url);
+  }, []);
+
   const session =
     sessions.find(({ id }) => id === selectedSessionId) ?? sessions[0];
   const words = normalize(query).split(/\s+/).filter(Boolean);
@@ -43,7 +53,7 @@ export function KoriyamaBills() {
 
   return (
     <Container className="py-12">
-      <section id="bills" aria-labelledby="session-heading">
+      <section id="bills" tabIndex={-1} aria-labelledby="session-heading">
         <h2 id="session-heading" className="text-2xl font-bold">
           定例会の議案
         </h2>
